@@ -1,0 +1,7670 @@
+[
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538063,
+   "latitude": 31.206203,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:32:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538065,
+   "latitude": 31.2062,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:32:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538061,
+   "latitude": 31.206198,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:32:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538051,
+   "latitude": 31.206233,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:32:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538035,
+   "latitude": 31.206261,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:31:57",
+   "currentPosition": "是"
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538025,
+   "latitude": 31.206248,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:31:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538,
+   "latitude": 31.20625,
+   "speed": 0,
+   "direction": 300,
+   "time": "2024-06-24 16:31:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537961,
+   "latitude": 31.206286,
+   "speed": 1,
+   "direction": 300,
+   "time": "2024-06-24 16:31:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538015,
+   "latitude": 31.20627,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:31:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537995,
+   "latitude": 31.206271,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:30:58",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538001,
+   "latitude": 31.206258,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:30:48",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538005,
+   "latitude": 31.206275,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:30:38",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538003,
+   "latitude": 31.206281,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:30:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538003,
+   "latitude": 31.206283,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:30:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537981,
+   "latitude": 31.20625,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:30:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537998,
+   "latitude": 31.206236,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:29:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53801,
+   "latitude": 31.20624,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:29:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537993,
+   "latitude": 31.206245,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:29:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538021,
+   "latitude": 31.206233,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:29:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537995,
+   "latitude": 31.206201,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:28:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53798,
+   "latitude": 31.206206,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:28:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537971,
+   "latitude": 31.20621,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:28:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538061,
+   "latitude": 31.206103,
+   "speed": 14,
+   "direction": 310,
+   "time": "2024-06-24 16:28:18",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538353,
+   "latitude": 31.205875,
+   "speed": 7,
+   "direction": 290,
+   "time": "2024-06-24 16:28:08",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538403,
+   "latitude": 31.205735,
+   "speed": 7,
+   "direction": 120,
+   "time": "2024-06-24 16:27:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538178,
+   "latitude": 31.205945,
+   "speed": 9,
+   "direction": 130,
+   "time": "2024-06-24 16:27:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538091,
+   "latitude": 31.206015,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:27:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538058,
+   "latitude": 31.206041,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:27:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537931,
+   "latitude": 31.206153,
+   "speed": 9,
+   "direction": 120,
+   "time": "2024-06-24 16:27:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53773,
+   "latitude": 31.206285,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:27:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537558,
+   "latitude": 31.206418,
+   "speed": 13,
+   "direction": 130,
+   "time": "2024-06-24 16:26:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537315,
+   "latitude": 31.206623,
+   "speed": 1,
+   "direction": 120,
+   "time": "2024-06-24 16:26:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537285,
+   "latitude": 31.20665,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:26:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537285,
+   "latitude": 31.206651,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:26:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537278,
+   "latitude": 31.206636,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:26:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537251,
+   "latitude": 31.206655,
+   "speed": 0,
+   "direction": 130,
+   "time": "2024-06-24 16:26:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537156,
+   "latitude": 31.206691,
+   "speed": 7,
+   "direction": 140,
+   "time": "2024-06-24 16:25:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53696,
+   "latitude": 31.20688,
+   "speed": 11,
+   "direction": 120,
+   "time": "2024-06-24 16:25:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536736,
+   "latitude": 31.20697,
+   "speed": 7,
+   "direction": 230,
+   "time": "2024-06-24 16:25:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537048,
+   "latitude": 31.206878,
+   "speed": 13,
+   "direction": 300,
+   "time": "2024-06-24 16:25:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537415,
+   "latitude": 31.206686,
+   "speed": 16,
+   "direction": 310,
+   "time": "2024-06-24 16:24:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537798,
+   "latitude": 31.206385,
+   "speed": 16,
+   "direction": 310,
+   "time": "2024-06-24 16:24:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538073,
+   "latitude": 31.206185,
+   "speed": 11,
+   "direction": 310,
+   "time": "2024-06-24 16:24:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538431,
+   "latitude": 31.205896,
+   "speed": 14,
+   "direction": 300,
+   "time": "2024-06-24 16:24:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538881,
+   "latitude": 31.20595,
+   "speed": 24,
+   "direction": 230,
+   "time": "2024-06-24 16:24:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539428,
+   "latitude": 31.20631,
+   "speed": 20,
+   "direction": 230,
+   "time": "2024-06-24 16:24:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539923,
+   "latitude": 31.206333,
+   "speed": 13,
+   "direction": 320,
+   "time": "2024-06-24 16:23:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540183,
+   "latitude": 31.205975,
+   "speed": 13,
+   "direction": 330,
+   "time": "2024-06-24 16:23:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540271,
+   "latitude": 31.205836,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:23:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540268,
+   "latitude": 31.205848,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:23:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540263,
+   "latitude": 31.205858,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 16:23:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54032,
+   "latitude": 31.205803,
+   "speed": 11,
+   "direction": 320,
+   "time": "2024-06-24 16:23:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540795,
+   "latitude": 31.205111,
+   "speed": 44,
+   "direction": 320,
+   "time": "2024-06-24 16:22:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.541541,
+   "latitude": 31.204013,
+   "speed": 51,
+   "direction": 320,
+   "time": "2024-06-24 16:22:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542256,
+   "latitude": 31.202981,
+   "speed": 40,
+   "direction": 320,
+   "time": "2024-06-24 16:22:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542756,
+   "latitude": 31.202393,
+   "speed": 18,
+   "direction": 290,
+   "time": "2024-06-24 16:22:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54309,
+   "latitude": 31.202416,
+   "speed": 9,
+   "direction": 230,
+   "time": "2024-06-24 16:22:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543423,
+   "latitude": 31.202568,
+   "speed": 11,
+   "direction": 240,
+   "time": "2024-06-24 16:22:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54421,
+   "latitude": 31.202978,
+   "speed": 35,
+   "direction": 230,
+   "time": "2024-06-24 16:21:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545291,
+   "latitude": 31.203521,
+   "speed": 46,
+   "direction": 240,
+   "time": "2024-06-24 16:21:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546461,
+   "latitude": 31.204108,
+   "speed": 48,
+   "direction": 230,
+   "time": "2024-06-24 16:21:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54774,
+   "latitude": 31.20472,
+   "speed": 48,
+   "direction": 230,
+   "time": "2024-06-24 16:21:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54895,
+   "latitude": 31.205306,
+   "speed": 42,
+   "direction": 240,
+   "time": "2024-06-24 16:21:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550088,
+   "latitude": 31.205711,
+   "speed": 40,
+   "direction": 250,
+   "time": "2024-06-24 16:20:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551275,
+   "latitude": 31.206048,
+   "speed": 38,
+   "direction": 250,
+   "time": "2024-06-24 16:20:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552248,
+   "latitude": 31.206193,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 16:20:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552243,
+   "latitude": 31.206205,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 16:20:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552241,
+   "latitude": 31.206215,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 16:20:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552241,
+   "latitude": 31.20623,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 16:19:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552246,
+   "latitude": 31.206255,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 16:19:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552363,
+   "latitude": 31.20625,
+   "speed": 11,
+   "direction": 260,
+   "time": "2024-06-24 16:19:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.553025,
+   "latitude": 31.206273,
+   "speed": 37,
+   "direction": 260,
+   "time": "2024-06-24 16:19:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554281,
+   "latitude": 31.206296,
+   "speed": 40,
+   "direction": 270,
+   "time": "2024-06-24 16:19:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555521,
+   "latitude": 31.206273,
+   "speed": 44,
+   "direction": 270,
+   "time": "2024-06-24 16:18:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.556816,
+   "latitude": 31.206203,
+   "speed": 42,
+   "direction": 260,
+   "time": "2024-06-24 16:18:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5581,
+   "latitude": 31.2062,
+   "speed": 42,
+   "direction": 260,
+   "time": "2024-06-24 16:18:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.559308,
+   "latitude": 31.206313,
+   "speed": 37,
+   "direction": 260,
+   "time": "2024-06-24 16:18:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560225,
+   "latitude": 31.206475,
+   "speed": 25,
+   "direction": 250,
+   "time": "2024-06-24 16:18:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560591,
+   "latitude": 31.206585,
+   "speed": 0,
+   "direction": 250,
+   "time": "2024-06-24 16:18:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560591,
+   "latitude": 31.20659,
+   "speed": 0,
+   "direction": 250,
+   "time": "2024-06-24 16:17:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560605,
+   "latitude": 31.206598,
+   "speed": 1,
+   "direction": 250,
+   "time": "2024-06-24 16:17:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56081,
+   "latitude": 31.206661,
+   "speed": 22,
+   "direction": 250,
+   "time": "2024-06-24 16:17:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.561918,
+   "latitude": 31.207053,
+   "speed": 59,
+   "direction": 240,
+   "time": "2024-06-24 16:17:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56508,
+   "latitude": 31.208485,
+   "speed": 55,
+   "direction": 240,
+   "time": "2024-06-24 16:17:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566403,
+   "latitude": 31.209176,
+   "speed": 48,
+   "direction": 240,
+   "time": "2024-06-24 16:16:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567588,
+   "latitude": 31.209641,
+   "speed": 42,
+   "direction": 240,
+   "time": "2024-06-24 16:16:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568816,
+   "latitude": 31.210193,
+   "speed": 48,
+   "direction": 240,
+   "time": "2024-06-24 16:16:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570036,
+   "latitude": 31.210778,
+   "speed": 40,
+   "direction": 230,
+   "time": "2024-06-24 16:16:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570578,
+   "latitude": 31.211276,
+   "speed": 9,
+   "direction": 140,
+   "time": "2024-06-24 16:16:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57046,
+   "latitude": 31.211523,
+   "speed": 11,
+   "direction": 160,
+   "time": "2024-06-24 16:15:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5703,
+   "latitude": 31.21155,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:15:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570296,
+   "latitude": 31.211546,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:15:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570286,
+   "latitude": 31.211571,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:15:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570253,
+   "latitude": 31.211641,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:15:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570261,
+   "latitude": 31.211586,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:15:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57026,
+   "latitude": 31.211581,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:14:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570256,
+   "latitude": 31.211588,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:14:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570253,
+   "latitude": 31.2116,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:14:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570238,
+   "latitude": 31.21164,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:14:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570235,
+   "latitude": 31.211658,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:14:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570225,
+   "latitude": 31.21169,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:14:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570236,
+   "latitude": 31.211676,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:13:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57026,
+   "latitude": 31.211621,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:13:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570283,
+   "latitude": 31.211576,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:13:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570296,
+   "latitude": 31.211553,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:13:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570306,
+   "latitude": 31.211553,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:13:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570348,
+   "latitude": 31.211505,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:13:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570438,
+   "latitude": 31.211408,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:12:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570431,
+   "latitude": 31.211421,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:12:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570403,
+   "latitude": 31.211453,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:12:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57039,
+   "latitude": 31.211461,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:12:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570368,
+   "latitude": 31.21148,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:12:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57036,
+   "latitude": 31.211505,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:11:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570365,
+   "latitude": 31.211493,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:11:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570381,
+   "latitude": 31.211481,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 16:11:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57052,
+   "latitude": 31.211541,
+   "speed": 3,
+   "direction": 0,
+   "time": "2024-06-24 16:11:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570608,
+   "latitude": 31.211253,
+   "speed": 7,
+   "direction": 320,
+   "time": "2024-06-24 16:11:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570876,
+   "latitude": 31.211148,
+   "speed": 27,
+   "direction": 240,
+   "time": "2024-06-24 16:10:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.572071,
+   "latitude": 31.21169,
+   "speed": 53,
+   "direction": 240,
+   "time": "2024-06-24 16:10:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573446,
+   "latitude": 31.212331,
+   "speed": 53,
+   "direction": 240,
+   "time": "2024-06-24 16:10:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.576415,
+   "latitude": 31.213298,
+   "speed": 51,
+   "direction": 250,
+   "time": "2024-06-24 16:10:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.580431,
+   "latitude": 31.214275,
+   "speed": 50,
+   "direction": 250,
+   "time": "2024-06-24 16:09:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.581661,
+   "latitude": 31.214548,
+   "speed": 29,
+   "direction": 250,
+   "time": "2024-06-24 16:09:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.582403,
+   "latitude": 31.214838,
+   "speed": 29,
+   "direction": 240,
+   "time": "2024-06-24 16:09:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.583011,
+   "latitude": 31.215131,
+   "speed": 14,
+   "direction": 230,
+   "time": "2024-06-24 16:09:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.583151,
+   "latitude": 31.215203,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 16:09:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.58314,
+   "latitude": 31.215231,
+   "speed": 3,
+   "direction": 240,
+   "time": "2024-06-24 16:08:57",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.583338,
+   "latitude": 31.215563,
+   "speed": 29,
+   "direction": 170,
+   "time": "2024-06-24 16:08:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.58334,
+   "latitude": 31.216565,
+   "speed": 44,
+   "direction": 180,
+   "time": "2024-06-24 16:08:37",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.583335,
+   "latitude": 31.217903,
+   "speed": 61,
+   "direction": 180,
+   "time": "2024-06-24 16:08:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.583291,
+   "latitude": 31.219376,
+   "speed": 50,
+   "direction": 170,
+   "time": "2024-06-24 16:08:17",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.58322,
+   "latitude": 31.220471,
+   "speed": 33,
+   "direction": 170,
+   "time": "2024-06-24 16:08:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.583193,
+   "latitude": 31.221011,
+   "speed": 3,
+   "direction": 170,
+   "time": "2024-06-24 16:07:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.580133,
+   "latitude": 31.231638,
+   "speed": 40,
+   "direction": 150,
+   "time": "2024-06-24 16:06:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.579685,
+   "latitude": 31.232428,
+   "speed": 20,
+   "direction": 150,
+   "time": "2024-06-24 16:06:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.579491,
+   "latitude": 31.232678,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 16:06:07",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.579506,
+   "latitude": 31.232681,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 16:05:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.579336,
+   "latitude": 31.233068,
+   "speed": 31,
+   "direction": 150,
+   "time": "2024-06-24 16:05:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.578881,
+   "latitude": 31.233526,
+   "speed": 24,
+   "direction": 70,
+   "time": "2024-06-24 16:05:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.577918,
+   "latitude": 31.233243,
+   "speed": 38,
+   "direction": 70,
+   "time": "2024-06-24 16:05:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57672,
+   "latitude": 31.232881,
+   "speed": 46,
+   "direction": 60,
+   "time": "2024-06-24 16:04:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575535,
+   "latitude": 31.232515,
+   "speed": 31,
+   "direction": 70,
+   "time": "2024-06-24 16:04:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574836,
+   "latitude": 31.232591,
+   "speed": 20,
+   "direction": 140,
+   "time": "2024-06-24 16:04:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574668,
+   "latitude": 31.23296,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 16:04:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57463,
+   "latitude": 31.233001,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 16:04:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57459,
+   "latitude": 31.233051,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 16:04:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57439,
+   "latitude": 31.233463,
+   "speed": 24,
+   "direction": 160,
+   "time": "2024-06-24 16:03:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574055,
+   "latitude": 31.234356,
+   "speed": 27,
+   "direction": 160,
+   "time": "2024-06-24 16:03:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573785,
+   "latitude": 31.234958,
+   "speed": 20,
+   "direction": 160,
+   "time": "2024-06-24 16:03:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57352,
+   "latitude": 31.235608,
+   "speed": 20,
+   "direction": 160,
+   "time": "2024-06-24 16:03:27",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.571535,
+   "latitude": 31.240291,
+   "speed": 29,
+   "direction": 150,
+   "time": "2024-06-24 16:01:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570706,
+   "latitude": 31.241911,
+   "speed": 11,
+   "direction": 220,
+   "time": "2024-06-24 16:00:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570761,
+   "latitude": 31.241948,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 16:00:47",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570766,
+   "latitude": 31.241948,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 16:00:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570783,
+   "latitude": 31.241938,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 16:00:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.571003,
+   "latitude": 31.242036,
+   "speed": 18,
+   "direction": 240,
+   "time": "2024-06-24 16:00:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.571888,
+   "latitude": 31.242438,
+   "speed": 38,
+   "direction": 240,
+   "time": "2024-06-24 16:00:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.572961,
+   "latitude": 31.242953,
+   "speed": 35,
+   "direction": 240,
+   "time": "2024-06-24 15:59:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573588,
+   "latitude": 31.243178,
+   "speed": 13,
+   "direction": 290,
+   "time": "2024-06-24 15:59:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573775,
+   "latitude": 31.243046,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 15:59:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573776,
+   "latitude": 31.243045,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 15:59:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573775,
+   "latitude": 31.243045,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 15:59:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57378,
+   "latitude": 31.243036,
+   "speed": 1,
+   "direction": 320,
+   "time": "2024-06-24 15:59:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57387,
+   "latitude": 31.24291,
+   "speed": 3,
+   "direction": 320,
+   "time": "2024-06-24 15:58:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5739,
+   "latitude": 31.24287,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 15:58:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573901,
+   "latitude": 31.242865,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 15:58:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573948,
+   "latitude": 31.242795,
+   "speed": 13,
+   "direction": 330,
+   "time": "2024-06-24 15:58:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574298,
+   "latitude": 31.24232,
+   "speed": 31,
+   "direction": 330,
+   "time": "2024-06-24 15:58:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574791,
+   "latitude": 31.241573,
+   "speed": 33,
+   "direction": 320,
+   "time": "2024-06-24 15:57:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57526,
+   "latitude": 31.240893,
+   "speed": 24,
+   "direction": 320,
+   "time": "2024-06-24 15:57:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57567,
+   "latitude": 31.240063,
+   "speed": 7,
+   "direction": 40,
+   "time": "2024-06-24 15:57:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57539,
+   "latitude": 31.239915,
+   "speed": 7,
+   "direction": 60,
+   "time": "2024-06-24 15:57:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575368,
+   "latitude": 31.239896,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:57:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575371,
+   "latitude": 31.239886,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:56:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575378,
+   "latitude": 31.239876,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:56:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56811,
+   "latitude": 31.237071,
+   "speed": 11,
+   "direction": 20,
+   "time": "2024-06-24 15:54:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568135,
+   "latitude": 31.23666,
+   "speed": 16,
+   "direction": 340,
+   "time": "2024-06-24 15:54:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568491,
+   "latitude": 31.23574,
+   "speed": 29,
+   "direction": 340,
+   "time": "2024-06-24 15:54:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56883,
+   "latitude": 31.23492,
+   "speed": 35,
+   "direction": 340,
+   "time": "2024-06-24 15:54:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56917,
+   "latitude": 31.23417,
+   "speed": 24,
+   "direction": 300,
+   "time": "2024-06-24 15:54:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.569946,
+   "latitude": 31.234248,
+   "speed": 35,
+   "direction": 250,
+   "time": "2024-06-24 15:53:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.571125,
+   "latitude": 31.234613,
+   "speed": 46,
+   "direction": 250,
+   "time": "2024-06-24 15:53:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.572436,
+   "latitude": 31.235,
+   "speed": 44,
+   "direction": 250,
+   "time": "2024-06-24 15:53:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573948,
+   "latitude": 31.235513,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:53:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573946,
+   "latitude": 31.235511,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:52:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573945,
+   "latitude": 31.23551,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:52:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57395,
+   "latitude": 31.235508,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:52:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.573953,
+   "latitude": 31.235506,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:52:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57396,
+   "latitude": 31.235485,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:52:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574096,
+   "latitude": 31.235496,
+   "speed": 16,
+   "direction": 230,
+   "time": "2024-06-24 15:52:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574986,
+   "latitude": 31.23579,
+   "speed": 38,
+   "direction": 240,
+   "time": "2024-06-24 15:51:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57607,
+   "latitude": 31.236111,
+   "speed": 38,
+   "direction": 250,
+   "time": "2024-06-24 15:51:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.577166,
+   "latitude": 31.236445,
+   "speed": 37,
+   "direction": 250,
+   "time": "2024-06-24 15:51:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.578083,
+   "latitude": 31.23621,
+   "speed": 13,
+   "direction": 330,
+   "time": "2024-06-24 15:51:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.577173,
+   "latitude": 31.237616,
+   "speed": 38,
+   "direction": 150,
+   "time": "2024-06-24 15:49:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.576725,
+   "latitude": 31.238495,
+   "speed": 38,
+   "direction": 150,
+   "time": "2024-06-24 15:49:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.576218,
+   "latitude": 31.239313,
+   "speed": 35,
+   "direction": 150,
+   "time": "2024-06-24 15:49:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575735,
+   "latitude": 31.240028,
+   "speed": 24,
+   "direction": 140,
+   "time": "2024-06-24 15:49:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5755,
+   "latitude": 31.24039,
+   "speed": 7,
+   "direction": 140,
+   "time": "2024-06-24 15:49:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575451,
+   "latitude": 31.240455,
+   "speed": 3,
+   "direction": 140,
+   "time": "2024-06-24 15:48:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.575141,
+   "latitude": 31.240931,
+   "speed": 33,
+   "direction": 140,
+   "time": "2024-06-24 15:48:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574615,
+   "latitude": 31.241683,
+   "speed": 29,
+   "direction": 140,
+   "time": "2024-06-24 15:48:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.574055,
+   "latitude": 31.241985,
+   "speed": 22,
+   "direction": 60,
+   "time": "2024-06-24 15:48:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57331,
+   "latitude": 31.241648,
+   "speed": 29,
+   "direction": 60,
+   "time": "2024-06-24 15:48:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.571158,
+   "latitude": 31.240586,
+   "speed": 14,
+   "direction": 60,
+   "time": "2024-06-24 15:47:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57103,
+   "latitude": 31.240543,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 15:47:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570805,
+   "latitude": 31.24045,
+   "speed": 27,
+   "direction": 60,
+   "time": "2024-06-24 15:47:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568716,
+   "latitude": 31.239495,
+   "speed": 18,
+   "direction": 60,
+   "time": "2024-06-24 15:46:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568128,
+   "latitude": 31.2392,
+   "speed": 20,
+   "direction": 60,
+   "time": "2024-06-24 15:46:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567655,
+   "latitude": 31.238775,
+   "speed": 29,
+   "direction": 20,
+   "time": "2024-06-24 15:46:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5676,
+   "latitude": 31.238018,
+   "speed": 29,
+   "direction": 340,
+   "time": "2024-06-24 15:46:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567863,
+   "latitude": 31.237293,
+   "speed": 29,
+   "direction": 340,
+   "time": "2024-06-24 15:46:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568073,
+   "latitude": 31.23676,
+   "speed": 14,
+   "direction": 340,
+   "time": "2024-06-24 15:45:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568225,
+   "latitude": 31.236313,
+   "speed": 13,
+   "direction": 330,
+   "time": "2024-06-24 15:45:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568418,
+   "latitude": 31.235851,
+   "speed": 22,
+   "direction": 340,
+   "time": "2024-06-24 15:45:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568558,
+   "latitude": 31.235458,
+   "speed": 11,
+   "direction": 330,
+   "time": "2024-06-24 15:45:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568771,
+   "latitude": 31.234916,
+   "speed": 31,
+   "direction": 340,
+   "time": "2024-06-24 15:44:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.569146,
+   "latitude": 31.233961,
+   "speed": 44,
+   "direction": 340,
+   "time": "2024-06-24 15:44:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.569558,
+   "latitude": 31.232898,
+   "speed": 42,
+   "direction": 340,
+   "time": "2024-06-24 15:44:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56994,
+   "latitude": 31.231915,
+   "speed": 40,
+   "direction": 340,
+   "time": "2024-06-24 15:44:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.57028,
+   "latitude": 31.23107,
+   "speed": 27,
+   "direction": 340,
+   "time": "2024-06-24 15:44:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570303,
+   "latitude": 31.230663,
+   "speed": 1,
+   "direction": 50,
+   "time": "2024-06-24 15:44:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570296,
+   "latitude": 31.230656,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:43:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570298,
+   "latitude": 31.230656,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:43:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5703,
+   "latitude": 31.23066,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:43:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570301,
+   "latitude": 31.230653,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:43:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570308,
+   "latitude": 31.230645,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:43:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570308,
+   "latitude": 31.230636,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:43:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570305,
+   "latitude": 31.230638,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:42:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.570303,
+   "latitude": 31.23064,
+   "speed": 0,
+   "direction": 50,
+   "time": "2024-06-24 15:42:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56987,
+   "latitude": 31.230458,
+   "speed": 33,
+   "direction": 60,
+   "time": "2024-06-24 15:42:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568883,
+   "latitude": 31.230075,
+   "speed": 42,
+   "direction": 60,
+   "time": "2024-06-24 15:42:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567773,
+   "latitude": 31.229638,
+   "speed": 42,
+   "direction": 60,
+   "time": "2024-06-24 15:42:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56673,
+   "latitude": 31.229166,
+   "speed": 31,
+   "direction": 40,
+   "time": "2024-06-24 15:42:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566505,
+   "latitude": 31.228441,
+   "speed": 38,
+   "direction": 340,
+   "time": "2024-06-24 15:41:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566706,
+   "latitude": 31.2274,
+   "speed": 46,
+   "direction": 340,
+   "time": "2024-06-24 15:41:46",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567028,
+   "latitude": 31.226218,
+   "speed": 50,
+   "direction": 340,
+   "time": "2024-06-24 15:41:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567313,
+   "latitude": 31.22491,
+   "speed": 53,
+   "direction": 340,
+   "time": "2024-06-24 15:41:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567975,
+   "latitude": 31.221998,
+   "speed": 59,
+   "direction": 350,
+   "time": "2024-06-24 15:41:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568203,
+   "latitude": 31.22052,
+   "speed": 57,
+   "direction": 340,
+   "time": "2024-06-24 15:40:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568528,
+   "latitude": 31.219125,
+   "speed": 48,
+   "direction": 340,
+   "time": "2024-06-24 15:40:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568813,
+   "latitude": 31.218088,
+   "speed": 25,
+   "direction": 340,
+   "time": "2024-06-24 15:40:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56866,
+   "latitude": 31.217631,
+   "speed": 16,
+   "direction": 60,
+   "time": "2024-06-24 15:40:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568335,
+   "latitude": 31.217503,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:40:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56832,
+   "latitude": 31.217486,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:40:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56832,
+   "latitude": 31.217485,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:39:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568316,
+   "latitude": 31.217488,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:39:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568313,
+   "latitude": 31.217481,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:39:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568313,
+   "latitude": 31.217478,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:39:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568315,
+   "latitude": 31.217475,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:39:16",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.568325,
+   "latitude": 31.217481,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:39:06",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56833,
+   "latitude": 31.217491,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:38:56",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56772,
+   "latitude": 31.217375,
+   "speed": 40,
+   "direction": 70,
+   "time": "2024-06-24 15:38:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566226,
+   "latitude": 31.217123,
+   "speed": 57,
+   "direction": 70,
+   "time": "2024-06-24 15:38:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.564483,
+   "latitude": 31.216788,
+   "speed": 59,
+   "direction": 70,
+   "time": "2024-06-24 15:38:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.562795,
+   "latitude": 31.21654,
+   "speed": 57,
+   "direction": 70,
+   "time": "2024-06-24 15:38:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.561036,
+   "latitude": 31.216298,
+   "speed": 57,
+   "direction": 80,
+   "time": "2024-06-24 15:37:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.559405,
+   "latitude": 31.216076,
+   "speed": 51,
+   "direction": 70,
+   "time": "2024-06-24 15:37:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558051,
+   "latitude": 31.215835,
+   "speed": 37,
+   "direction": 60,
+   "time": "2024-06-24 15:37:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55758,
+   "latitude": 31.21531,
+   "speed": 25,
+   "direction": 350,
+   "time": "2024-06-24 15:37:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557728,
+   "latitude": 31.214565,
+   "speed": 31,
+   "direction": 350,
+   "time": "2024-06-24 15:37:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557873,
+   "latitude": 31.213893,
+   "speed": 18,
+   "direction": 340,
+   "time": "2024-06-24 15:37:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557998,
+   "latitude": 31.213363,
+   "speed": 22,
+   "direction": 340,
+   "time": "2024-06-24 15:36:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558178,
+   "latitude": 31.212746,
+   "speed": 18,
+   "direction": 340,
+   "time": "2024-06-24 15:36:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558311,
+   "latitude": 31.21232,
+   "speed": 3,
+   "direction": 350,
+   "time": "2024-06-24 15:36:36",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558326,
+   "latitude": 31.212248,
+   "speed": 9,
+   "direction": 340,
+   "time": "2024-06-24 15:36:26",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558533,
+   "latitude": 31.211576,
+   "speed": 44,
+   "direction": 340,
+   "time": "2024-06-24 15:36:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558873,
+   "latitude": 31.21052,
+   "speed": 24,
+   "direction": 350,
+   "time": "2024-06-24 15:36:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558633,
+   "latitude": 31.210095,
+   "speed": 16,
+   "direction": 70,
+   "time": "2024-06-24 15:35:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558355,
+   "latitude": 31.210053,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 15:35:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558358,
+   "latitude": 31.210048,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 15:35:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558363,
+   "latitude": 31.210043,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 15:35:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558363,
+   "latitude": 31.210048,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 15:35:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558346,
+   "latitude": 31.210075,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 15:35:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55833,
+   "latitude": 31.210103,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 15:34:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558248,
+   "latitude": 31.210133,
+   "speed": 9,
+   "direction": 80,
+   "time": "2024-06-24 15:34:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557715,
+   "latitude": 31.210166,
+   "speed": 20,
+   "direction": 80,
+   "time": "2024-06-24 15:34:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557126,
+   "latitude": 31.210136,
+   "speed": 11,
+   "direction": 70,
+   "time": "2024-06-24 15:34:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.556983,
+   "latitude": 31.210056,
+   "speed": 1,
+   "direction": 70,
+   "time": "2024-06-24 15:34:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55701,
+   "latitude": 31.209993,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:34:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557013,
+   "latitude": 31.209968,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:33:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.556913,
+   "latitude": 31.20997,
+   "speed": 13,
+   "direction": 60,
+   "time": "2024-06-24 15:33:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.556211,
+   "latitude": 31.209793,
+   "speed": 33,
+   "direction": 70,
+   "time": "2024-06-24 15:33:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555191,
+   "latitude": 31.209658,
+   "speed": 37,
+   "direction": 70,
+   "time": "2024-06-24 15:33:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554081,
+   "latitude": 31.209511,
+   "speed": 35,
+   "direction": 70,
+   "time": "2024-06-24 15:33:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552891,
+   "latitude": 31.20935,
+   "speed": 40,
+   "direction": 80,
+   "time": "2024-06-24 15:33:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551818,
+   "latitude": 31.209208,
+   "speed": 31,
+   "direction": 80,
+   "time": "2024-06-24 15:32:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551065,
+   "latitude": 31.209081,
+   "speed": 18,
+   "direction": 70,
+   "time": "2024-06-24 15:32:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55076,
+   "latitude": 31.20905,
+   "speed": 0,
+   "direction": 70,
+   "time": "2024-06-24 15:32:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550476,
+   "latitude": 31.208998,
+   "speed": 20,
+   "direction": 80,
+   "time": "2024-06-24 15:32:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549846,
+   "latitude": 31.20885,
+   "speed": 27,
+   "direction": 60,
+   "time": "2024-06-24 15:32:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54909,
+   "latitude": 31.208521,
+   "speed": 29,
+   "direction": 70,
+   "time": "2024-06-24 15:32:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548258,
+   "latitude": 31.208388,
+   "speed": 24,
+   "direction": 80,
+   "time": "2024-06-24 15:31:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547621,
+   "latitude": 31.208313,
+   "speed": 14,
+   "direction": 80,
+   "time": "2024-06-24 15:31:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547446,
+   "latitude": 31.208308,
+   "speed": 3,
+   "direction": 120,
+   "time": "2024-06-24 15:31:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54727,
+   "latitude": 31.20869,
+   "speed": 33,
+   "direction": 160,
+   "time": "2024-06-24 15:31:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54692,
+   "latitude": 31.210273,
+   "speed": 18,
+   "direction": 160,
+   "time": "2024-06-24 15:31:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54688,
+   "latitude": 31.21046,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 15:30:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546808,
+   "latitude": 31.210823,
+   "speed": 22,
+   "direction": 160,
+   "time": "2024-06-24 15:30:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54665,
+   "latitude": 31.211411,
+   "speed": 16,
+   "direction": 160,
+   "time": "2024-06-24 15:30:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546618,
+   "latitude": 31.21155,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 15:30:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54661,
+   "latitude": 31.211595,
+   "speed": 5,
+   "direction": 160,
+   "time": "2024-06-24 15:30:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546548,
+   "latitude": 31.211891,
+   "speed": 18,
+   "direction": 160,
+   "time": "2024-06-24 15:30:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546538,
+   "latitude": 31.212315,
+   "speed": 9,
+   "direction": 190,
+   "time": "2024-06-24 15:29:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546591,
+   "latitude": 31.212346,
+   "speed": 1,
+   "direction": 0,
+   "time": "2024-06-24 15:29:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5466,
+   "latitude": 31.212296,
+   "speed": 3,
+   "direction": 0,
+   "time": "2024-06-24 15:29:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546743,
+   "latitude": 31.211541,
+   "speed": 27,
+   "direction": 340,
+   "time": "2024-06-24 15:29:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5469,
+   "latitude": 31.210838,
+   "speed": 14,
+   "direction": 350,
+   "time": "2024-06-24 15:29:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547081,
+   "latitude": 31.20997,
+   "speed": 13,
+   "direction": 350,
+   "time": "2024-06-24 15:28:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54713,
+   "latitude": 31.209726,
+   "speed": 18,
+   "direction": 350,
+   "time": "2024-06-24 15:28:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547228,
+   "latitude": 31.209188,
+   "speed": 16,
+   "direction": 350,
+   "time": "2024-06-24 15:28:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547308,
+   "latitude": 31.208778,
+   "speed": 14,
+   "direction": 350,
+   "time": "2024-06-24 15:28:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547365,
+   "latitude": 31.208443,
+   "speed": 18,
+   "direction": 340,
+   "time": "2024-06-24 15:27:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547505,
+   "latitude": 31.207793,
+   "speed": 33,
+   "direction": 350,
+   "time": "2024-06-24 15:27:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547651,
+   "latitude": 31.207008,
+   "speed": 29,
+   "direction": 340,
+   "time": "2024-06-24 15:27:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545071,
+   "latitude": 31.208035,
+   "speed": 37,
+   "direction": 80,
+   "time": "2024-06-24 15:26:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544025,
+   "latitude": 31.2079,
+   "speed": 27,
+   "direction": 70,
+   "time": "2024-06-24 15:25:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54332,
+   "latitude": 31.207733,
+   "speed": 13,
+   "direction": 70,
+   "time": "2024-06-24 15:25:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54314,
+   "latitude": 31.207675,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:25:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543141,
+   "latitude": 31.207676,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:25:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542963,
+   "latitude": 31.207615,
+   "speed": 14,
+   "direction": 60,
+   "time": "2024-06-24 15:25:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5422,
+   "latitude": 31.207393,
+   "speed": 33,
+   "direction": 60,
+   "time": "2024-06-24 15:25:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54142,
+   "latitude": 31.207178,
+   "speed": 24,
+   "direction": 60,
+   "time": "2024-06-24 15:24:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540756,
+   "latitude": 31.206906,
+   "speed": 24,
+   "direction": 60,
+   "time": "2024-06-24 15:24:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54018,
+   "latitude": 31.206678,
+   "speed": 25,
+   "direction": 60,
+   "time": "2024-06-24 15:24:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539528,
+   "latitude": 31.20636,
+   "speed": 18,
+   "direction": 50,
+   "time": "2024-06-24 15:24:25",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5391,
+   "latitude": 31.206058,
+   "speed": 18,
+   "direction": 40,
+   "time": "2024-06-24 15:24:15",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53867,
+   "latitude": 31.205723,
+   "speed": 25,
+   "direction": 30,
+   "time": "2024-06-24 15:24:05",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538083,
+   "latitude": 31.205148,
+   "speed": 37,
+   "direction": 40,
+   "time": "2024-06-24 15:23:55",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53756,
+   "latitude": 31.204535,
+   "speed": 20,
+   "direction": 30,
+   "time": "2024-06-24 15:23:45",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537193,
+   "latitude": 31.204153,
+   "speed": 16,
+   "direction": 30,
+   "time": "2024-06-24 15:22:20",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536853,
+   "latitude": 31.20377,
+   "speed": 14,
+   "direction": 30,
+   "time": "2024-06-24 15:22:10",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536711,
+   "latitude": 31.20362,
+   "speed": 1,
+   "direction": 30,
+   "time": "2024-06-24 15:22:00",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536398,
+   "latitude": 31.203275,
+   "speed": 29,
+   "direction": 30,
+   "time": "2024-06-24 15:21:49",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535761,
+   "latitude": 31.202705,
+   "speed": 33,
+   "direction": 60,
+   "time": "2024-06-24 15:21:39",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.534773,
+   "latitude": 31.20251,
+   "speed": 37,
+   "direction": 80,
+   "time": "2024-06-24 15:21:29",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533885,
+   "latitude": 31.202458,
+   "speed": 22,
+   "direction": 80,
+   "time": "2024-06-24 15:21:19",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533203,
+   "latitude": 31.202425,
+   "speed": 16,
+   "direction": 80,
+   "time": "2024-06-24 15:21:09",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.532846,
+   "latitude": 31.202395,
+   "speed": 16,
+   "direction": 80,
+   "time": "2024-06-24 15:20:59",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.532318,
+   "latitude": 31.202461,
+   "speed": 25,
+   "direction": 150,
+   "time": "2024-06-24 15:20:50",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.532291,
+   "latitude": 31.203286,
+   "speed": 29,
+   "direction": 170,
+   "time": "2024-06-24 15:20:40",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.532013,
+   "latitude": 31.204055,
+   "speed": 29,
+   "direction": 150,
+   "time": "2024-06-24 15:20:30",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.531768,
+   "latitude": 31.204693,
+   "speed": 24,
+   "direction": 160,
+   "time": "2024-06-24 15:20:20",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53145,
+   "latitude": 31.205,
+   "speed": 13,
+   "direction": 70,
+   "time": "2024-06-24 15:20:10",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.531285,
+   "latitude": 31.20494,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:20:00",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.531286,
+   "latitude": 31.204933,
+   "speed": 0,
+   "direction": 60,
+   "time": "2024-06-24 15:19:50",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.531281,
+   "latitude": 31.204925,
+   "speed": 3,
+   "direction": 60,
+   "time": "2024-06-24 15:19:40",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53082,
+   "latitude": 31.204786,
+   "speed": 29,
+   "direction": 70,
+   "time": "2024-06-24 15:19:29",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.52988,
+   "latitude": 31.204691,
+   "speed": 31,
+   "direction": 90,
+   "time": "2024-06-24 15:19:19",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.529035,
+   "latitude": 31.204803,
+   "speed": 24,
+   "direction": 90,
+   "time": "2024-06-24 15:19:09",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.52878,
+   "latitude": 31.20463,
+   "speed": 18,
+   "direction": 350,
+   "time": "2024-06-24 15:18:59",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.528931,
+   "latitude": 31.20406,
+   "speed": 22,
+   "direction": 340,
+   "time": "2024-06-24 15:18:49",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.529191,
+   "latitude": 31.203415,
+   "speed": 25,
+   "direction": 320,
+   "time": "2024-06-24 15:18:39",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.529668,
+   "latitude": 31.202958,
+   "speed": 25,
+   "direction": 310,
+   "time": "2024-06-24 15:18:29",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.530345,
+   "latitude": 31.20259,
+   "speed": 27,
+   "direction": 290,
+   "time": "2024-06-24 15:18:19",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.531098,
+   "latitude": 31.202375,
+   "speed": 25,
+   "direction": 270,
+   "time": "2024-06-24 15:18:09",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.531761,
+   "latitude": 31.202328,
+   "speed": 20,
+   "direction": 260,
+   "time": "2024-06-24 15:18:00",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53241,
+   "latitude": 31.202375,
+   "speed": 18,
+   "direction": 260,
+   "time": "2024-06-24 15:17:50",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53264,
+   "latitude": 31.20239,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 15:17:40",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.532633,
+   "latitude": 31.202396,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 15:17:30",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.532765,
+   "latitude": 31.20241,
+   "speed": 13,
+   "direction": 260,
+   "time": "2024-06-24 15:17:20",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533353,
+   "latitude": 31.20246,
+   "speed": 22,
+   "direction": 260,
+   "time": "2024-06-24 15:17:10",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533723,
+   "latitude": 31.202341,
+   "speed": 5,
+   "direction": 0,
+   "time": "2024-06-24 15:16:59",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533728,
+   "latitude": 31.202248,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:16:49",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53373,
+   "latitude": 31.20224,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:16:39",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533733,
+   "latitude": 31.20224,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:16:29",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533735,
+   "latitude": 31.202245,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:16:19",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533746,
+   "latitude": 31.202241,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:16:09",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53376,
+   "latitude": 31.202231,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:15:59",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533761,
+   "latitude": 31.202228,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:15:49",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533766,
+   "latitude": 31.202225,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:15:39",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533771,
+   "latitude": 31.202215,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:15:30",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53377,
+   "latitude": 31.202208,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:15:20",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533775,
+   "latitude": 31.202155,
+   "speed": 7,
+   "direction": 350,
+   "time": "2024-06-24 15:15:10",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53382,
+   "latitude": 31.20157,
+   "speed": 29,
+   "direction": 350,
+   "time": "2024-06-24 15:15:00",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533888,
+   "latitude": 31.200581,
+   "speed": 44,
+   "direction": 350,
+   "time": "2024-06-24 15:14:50",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.533936,
+   "latitude": 31.199401,
+   "speed": 44,
+   "direction": 350,
+   "time": "2024-06-24 15:14:39",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.534021,
+   "latitude": 31.198291,
+   "speed": 42,
+   "direction": 350,
+   "time": "2024-06-24 15:14:29",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.534223,
+   "latitude": 31.19716,
+   "speed": 48,
+   "direction": 340,
+   "time": "2024-06-24 15:14:19",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5345,
+   "latitude": 31.195966,
+   "speed": 44,
+   "direction": 340,
+   "time": "2024-06-24 15:14:09",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.534723,
+   "latitude": 31.195046,
+   "speed": 24,
+   "direction": 330,
+   "time": "2024-06-24 15:13:59",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535308,
+   "latitude": 31.19486,
+   "speed": 27,
+   "direction": 260,
+   "time": "2024-06-24 15:13:49",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538885,
+   "latitude": 31.190595,
+   "speed": 13,
+   "direction": 0,
+   "time": "2024-06-24 15:13:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538801,
+   "latitude": 31.190408,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:13:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53881,
+   "latitude": 31.190395,
+   "speed": 1,
+   "direction": 350,
+   "time": "2024-06-24 15:13:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538813,
+   "latitude": 31.19034,
+   "speed": 0,
+   "direction": 170,
+   "time": "2024-06-24 15:12:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538828,
+   "latitude": 31.190703,
+   "speed": 25,
+   "direction": 170,
+   "time": "2024-06-24 15:12:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538865,
+   "latitude": 31.191435,
+   "speed": 24,
+   "direction": 190,
+   "time": "2024-06-24 15:12:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539021,
+   "latitude": 31.192118,
+   "speed": 31,
+   "direction": 180,
+   "time": "2024-06-24 15:12:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538893,
+   "latitude": 31.192943,
+   "speed": 31,
+   "direction": 160,
+   "time": "2024-06-24 15:12:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538561,
+   "latitude": 31.193681,
+   "speed": 29,
+   "direction": 160,
+   "time": "2024-06-24 15:12:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538376,
+   "latitude": 31.19445,
+   "speed": 27,
+   "direction": 160,
+   "time": "2024-06-24 15:11:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538921,
+   "latitude": 31.19534,
+   "speed": 33,
+   "direction": 250,
+   "time": "2024-06-24 15:11:35",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540063,
+   "latitude": 31.195723,
+   "speed": 44,
+   "direction": 240,
+   "time": "2024-06-24 15:11:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.541281,
+   "latitude": 31.196281,
+   "speed": 46,
+   "direction": 240,
+   "time": "2024-06-24 15:11:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542413,
+   "latitude": 31.19682,
+   "speed": 42,
+   "direction": 240,
+   "time": "2024-06-24 15:11:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543523,
+   "latitude": 31.197348,
+   "speed": 40,
+   "direction": 240,
+   "time": "2024-06-24 15:10:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544486,
+   "latitude": 31.197813,
+   "speed": 27,
+   "direction": 230,
+   "time": "2024-06-24 15:10:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54501,
+   "latitude": 31.198083,
+   "speed": 11,
+   "direction": 240,
+   "time": "2024-06-24 15:10:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54506,
+   "latitude": 31.198096,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:10:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545058,
+   "latitude": 31.198085,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:10:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545055,
+   "latitude": 31.19808,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:09:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545055,
+   "latitude": 31.198073,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:09:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545051,
+   "latitude": 31.198065,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:09:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545048,
+   "latitude": 31.198066,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:09:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545045,
+   "latitude": 31.198078,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:09:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545035,
+   "latitude": 31.198093,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 15:08:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545513,
+   "latitude": 31.19827,
+   "speed": 44,
+   "direction": 240,
+   "time": "2024-06-24 15:08:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54687,
+   "latitude": 31.198668,
+   "speed": 51,
+   "direction": 250,
+   "time": "2024-06-24 15:08:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549735,
+   "latitude": 31.199198,
+   "speed": 42,
+   "direction": 250,
+   "time": "2024-06-24 15:08:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55087,
+   "latitude": 31.199385,
+   "speed": 29,
+   "direction": 260,
+   "time": "2024-06-24 15:08:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551518,
+   "latitude": 31.199473,
+   "speed": 11,
+   "direction": 260,
+   "time": "2024-06-24 15:07:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55157,
+   "latitude": 31.199491,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 15:07:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551573,
+   "latitude": 31.199495,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 15:07:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551615,
+   "latitude": 31.199498,
+   "speed": 7,
+   "direction": 260,
+   "time": "2024-06-24 15:07:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552316,
+   "latitude": 31.1996,
+   "speed": 35,
+   "direction": 250,
+   "time": "2024-06-24 15:07:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.553308,
+   "latitude": 31.199741,
+   "speed": 25,
+   "direction": 250,
+   "time": "2024-06-24 15:07:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.553385,
+   "latitude": 31.200215,
+   "speed": 31,
+   "direction": 150,
+   "time": "2024-06-24 15:06:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552911,
+   "latitude": 31.201125,
+   "speed": 40,
+   "direction": 150,
+   "time": "2024-06-24 15:06:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552485,
+   "latitude": 31.201988,
+   "speed": 27,
+   "direction": 160,
+   "time": "2024-06-24 15:06:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552331,
+   "latitude": 31.202441,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 15:06:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552331,
+   "latitude": 31.20259,
+   "speed": 14,
+   "direction": 160,
+   "time": "2024-06-24 15:06:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552201,
+   "latitude": 31.203111,
+   "speed": 14,
+   "direction": 110,
+   "time": "2024-06-24 15:05:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550888,
+   "latitude": 31.202461,
+   "speed": 27,
+   "direction": 50,
+   "time": "2024-06-24 15:05:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550428,
+   "latitude": 31.20222,
+   "speed": 3,
+   "direction": 80,
+   "time": "2024-06-24 15:05:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550426,
+   "latitude": 31.202196,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 15:05:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550485,
+   "latitude": 31.202301,
+   "speed": 11,
+   "direction": 250,
+   "time": "2024-06-24 15:05:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551158,
+   "latitude": 31.202625,
+   "speed": 31,
+   "direction": 230,
+   "time": "2024-06-24 15:04:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551825,
+   "latitude": 31.203068,
+   "speed": 18,
+   "direction": 230,
+   "time": "2024-06-24 15:04:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552085,
+   "latitude": 31.203266,
+   "speed": 11,
+   "direction": 170,
+   "time": "2024-06-24 15:04:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552013,
+   "latitude": 31.203646,
+   "speed": 22,
+   "direction": 160,
+   "time": "2024-06-24 15:04:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551893,
+   "latitude": 31.204276,
+   "speed": 18,
+   "direction": 170,
+   "time": "2024-06-24 15:04:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551835,
+   "latitude": 31.20451,
+   "speed": 0,
+   "direction": 170,
+   "time": "2024-06-24 15:04:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551846,
+   "latitude": 31.20451,
+   "speed": 0,
+   "direction": 170,
+   "time": "2024-06-24 15:03:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551855,
+   "latitude": 31.204508,
+   "speed": 0,
+   "direction": 170,
+   "time": "2024-06-24 15:03:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551858,
+   "latitude": 31.204515,
+   "speed": 0,
+   "direction": 170,
+   "time": "2024-06-24 15:03:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551813,
+   "latitude": 31.204761,
+   "speed": 22,
+   "direction": 170,
+   "time": "2024-06-24 15:03:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551786,
+   "latitude": 31.205595,
+   "speed": 9,
+   "direction": 340,
+   "time": "2024-06-24 15:03:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551846,
+   "latitude": 31.20532,
+   "speed": 3,
+   "direction": 350,
+   "time": "2024-06-24 15:02:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55185,
+   "latitude": 31.205135,
+   "speed": 9,
+   "direction": 350,
+   "time": "2024-06-24 15:02:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551881,
+   "latitude": 31.205045,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 15:02:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551895,
+   "latitude": 31.20496,
+   "speed": 13,
+   "direction": 350,
+   "time": "2024-06-24 15:02:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552026,
+   "latitude": 31.204423,
+   "speed": 25,
+   "direction": 340,
+   "time": "2024-06-24 15:02:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552163,
+   "latitude": 31.20379,
+   "speed": 20,
+   "direction": 350,
+   "time": "2024-06-24 15:01:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55219,
+   "latitude": 31.203273,
+   "speed": 20,
+   "direction": 40,
+   "time": "2024-06-24 15:01:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551686,
+   "latitude": 31.202948,
+   "speed": 13,
+   "direction": 60,
+   "time": "2024-06-24 15:01:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551613,
+   "latitude": 31.202921,
+   "speed": 0,
+   "direction": 40,
+   "time": "2024-06-24 15:01:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551616,
+   "latitude": 31.202923,
+   "speed": 0,
+   "direction": 40,
+   "time": "2024-06-24 15:01:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550978,
+   "latitude": 31.202515,
+   "speed": 38,
+   "direction": 40,
+   "time": "2024-06-24 15:01:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550008,
+   "latitude": 31.20197,
+   "speed": 37,
+   "direction": 80,
+   "time": "2024-06-24 15:00:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548816,
+   "latitude": 31.201665,
+   "speed": 44,
+   "direction": 70,
+   "time": "2024-06-24 15:00:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547638,
+   "latitude": 31.201291,
+   "speed": 42,
+   "direction": 70,
+   "time": "2024-06-24 15:00:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546461,
+   "latitude": 31.200913,
+   "speed": 38,
+   "direction": 60,
+   "time": "2024-06-24 15:00:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545458,
+   "latitude": 31.200586,
+   "speed": 31,
+   "direction": 70,
+   "time": "2024-06-24 15:00:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54463,
+   "latitude": 31.200325,
+   "speed": 25,
+   "direction": 70,
+   "time": "2024-06-24 15:00:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544036,
+   "latitude": 31.200136,
+   "speed": 13,
+   "direction": 40,
+   "time": "2024-06-24 14:59:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543903,
+   "latitude": 31.199831,
+   "speed": 20,
+   "direction": 330,
+   "time": "2024-06-24 14:59:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544283,
+   "latitude": 31.198988,
+   "speed": 44,
+   "direction": 330,
+   "time": "2024-06-24 14:59:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544728,
+   "latitude": 31.198016,
+   "speed": 33,
+   "direction": 340,
+   "time": "2024-06-24 14:59:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544946,
+   "latitude": 31.197518,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:59:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544938,
+   "latitude": 31.197511,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:59:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544933,
+   "latitude": 31.197505,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:58:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544946,
+   "latitude": 31.197488,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:58:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544953,
+   "latitude": 31.197478,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:58:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544956,
+   "latitude": 31.197478,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:58:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544953,
+   "latitude": 31.197483,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:58:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544948,
+   "latitude": 31.197483,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:58:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544943,
+   "latitude": 31.197483,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:57:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545023,
+   "latitude": 31.197335,
+   "speed": 20,
+   "direction": 340,
+   "time": "2024-06-24 14:57:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545433,
+   "latitude": 31.196366,
+   "speed": 51,
+   "direction": 330,
+   "time": "2024-06-24 14:57:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545961,
+   "latitude": 31.195235,
+   "speed": 40,
+   "direction": 330,
+   "time": "2024-06-24 14:57:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546323,
+   "latitude": 31.194511,
+   "speed": 22,
+   "direction": 330,
+   "time": "2024-06-24 14:57:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546658,
+   "latitude": 31.193753,
+   "speed": 37,
+   "direction": 330,
+   "time": "2024-06-24 14:57:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54713,
+   "latitude": 31.192943,
+   "speed": 25,
+   "direction": 330,
+   "time": "2024-06-24 14:56:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547543,
+   "latitude": 31.19275,
+   "speed": 18,
+   "direction": 250,
+   "time": "2024-06-24 14:56:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54843,
+   "latitude": 31.192975,
+   "speed": 33,
+   "direction": 250,
+   "time": "2024-06-24 14:56:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549313,
+   "latitude": 31.193183,
+   "speed": 24,
+   "direction": 250,
+   "time": "2024-06-24 14:56:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54959,
+   "latitude": 31.193243,
+   "speed": 3,
+   "direction": 250,
+   "time": "2024-06-24 14:56:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550293,
+   "latitude": 31.193391,
+   "speed": 37,
+   "direction": 250,
+   "time": "2024-06-24 14:56:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551253,
+   "latitude": 31.193593,
+   "speed": 31,
+   "direction": 250,
+   "time": "2024-06-24 14:55:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552143,
+   "latitude": 31.193776,
+   "speed": 35,
+   "direction": 250,
+   "time": "2024-06-24 14:55:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.553156,
+   "latitude": 31.193978,
+   "speed": 25,
+   "direction": 250,
+   "time": "2024-06-24 14:55:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554021,
+   "latitude": 31.194166,
+   "speed": 31,
+   "direction": 250,
+   "time": "2024-06-24 14:55:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554783,
+   "latitude": 31.194286,
+   "speed": 16,
+   "direction": 290,
+   "time": "2024-06-24 14:55:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55492,
+   "latitude": 31.193975,
+   "speed": 14,
+   "direction": 350,
+   "time": "2024-06-24 14:55:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555015,
+   "latitude": 31.1933,
+   "speed": 40,
+   "direction": 350,
+   "time": "2024-06-24 14:54:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555181,
+   "latitude": 31.19231,
+   "speed": 31,
+   "direction": 340,
+   "time": "2024-06-24 14:54:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555353,
+   "latitude": 31.19177,
+   "speed": 11,
+   "direction": 340,
+   "time": "2024-06-24 14:54:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555236,
+   "latitude": 31.19187,
+   "speed": 20,
+   "direction": 170,
+   "time": "2024-06-24 14:54:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55508,
+   "latitude": 31.192736,
+   "speed": 46,
+   "direction": 170,
+   "time": "2024-06-24 14:54:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554876,
+   "latitude": 31.193956,
+   "speed": 50,
+   "direction": 170,
+   "time": "2024-06-24 14:54:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554683,
+   "latitude": 31.195118,
+   "speed": 40,
+   "direction": 170,
+   "time": "2024-06-24 14:53:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554488,
+   "latitude": 31.196106,
+   "speed": 38,
+   "direction": 170,
+   "time": "2024-06-24 14:53:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554266,
+   "latitude": 31.197213,
+   "speed": 48,
+   "direction": 160,
+   "time": "2024-06-24 14:53:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55402,
+   "latitude": 31.198343,
+   "speed": 40,
+   "direction": 160,
+   "time": "2024-06-24 14:53:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.553838,
+   "latitude": 31.19927,
+   "speed": 29,
+   "direction": 170,
+   "time": "2024-06-24 14:53:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5536,
+   "latitude": 31.199653,
+   "speed": 18,
+   "direction": 80,
+   "time": "2024-06-24 14:53:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552583,
+   "latitude": 31.1995,
+   "speed": 44,
+   "direction": 80,
+   "time": "2024-06-24 14:52:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551218,
+   "latitude": 31.19931,
+   "speed": 46,
+   "direction": 70,
+   "time": "2024-06-24 14:52:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549878,
+   "latitude": 31.199108,
+   "speed": 44,
+   "direction": 80,
+   "time": "2024-06-24 14:52:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54867,
+   "latitude": 31.198906,
+   "speed": 37,
+   "direction": 70,
+   "time": "2024-06-24 14:52:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54777,
+   "latitude": 31.198755,
+   "speed": 18,
+   "direction": 70,
+   "time": "2024-06-24 14:52:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547458,
+   "latitude": 31.198586,
+   "speed": 3,
+   "direction": 90,
+   "time": "2024-06-24 14:52:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547445,
+   "latitude": 31.198571,
+   "speed": 1,
+   "direction": 340,
+   "time": "2024-06-24 14:51:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54747,
+   "latitude": 31.198496,
+   "speed": 1,
+   "direction": 340,
+   "time": "2024-06-24 14:51:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5475,
+   "latitude": 31.198443,
+   "speed": 1,
+   "direction": 340,
+   "time": "2024-06-24 14:51:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547518,
+   "latitude": 31.198383,
+   "speed": 1,
+   "direction": 340,
+   "time": "2024-06-24 14:51:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547543,
+   "latitude": 31.19831,
+   "speed": 3,
+   "direction": 340,
+   "time": "2024-06-24 14:51:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547566,
+   "latitude": 31.198251,
+   "speed": 1,
+   "direction": 160,
+   "time": "2024-06-24 14:51:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547583,
+   "latitude": 31.19825,
+   "speed": 3,
+   "direction": 160,
+   "time": "2024-06-24 14:50:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547455,
+   "latitude": 31.19858,
+   "speed": 16,
+   "direction": 130,
+   "time": "2024-06-24 14:50:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546785,
+   "latitude": 31.19853,
+   "speed": 37,
+   "direction": 70,
+   "time": "2024-06-24 14:50:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545791,
+   "latitude": 31.198228,
+   "speed": 35,
+   "direction": 60,
+   "time": "2024-06-24 14:50:24",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544961,
+   "latitude": 31.197896,
+   "speed": 22,
+   "direction": 70,
+   "time": "2024-06-24 14:50:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544618,
+   "latitude": 31.197965,
+   "speed": 0,
+   "direction": 140,
+   "time": "2024-06-24 14:50:04",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544621,
+   "latitude": 31.197958,
+   "speed": 0,
+   "direction": 140,
+   "time": "2024-06-24 14:49:54",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544621,
+   "latitude": 31.19796,
+   "speed": 0,
+   "direction": 140,
+   "time": "2024-06-24 14:49:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544618,
+   "latitude": 31.197963,
+   "speed": 0,
+   "direction": 140,
+   "time": "2024-06-24 14:49:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544568,
+   "latitude": 31.198045,
+   "speed": 5,
+   "direction": 150,
+   "time": "2024-06-24 14:49:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544526,
+   "latitude": 31.198131,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:49:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544518,
+   "latitude": 31.19814,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:49:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544508,
+   "latitude": 31.198148,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:48:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544508,
+   "latitude": 31.198156,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:48:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54452,
+   "latitude": 31.19816,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:48:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544518,
+   "latitude": 31.198161,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:48:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544511,
+   "latitude": 31.198156,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:48:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54447,
+   "latitude": 31.198251,
+   "speed": 25,
+   "direction": 150,
+   "time": "2024-06-24 14:48:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544001,
+   "latitude": 31.199266,
+   "speed": 51,
+   "direction": 150,
+   "time": "2024-06-24 14:47:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543455,
+   "latitude": 31.200465,
+   "speed": 50,
+   "direction": 150,
+   "time": "2024-06-24 14:47:44",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542881,
+   "latitude": 31.201593,
+   "speed": 40,
+   "direction": 150,
+   "time": "2024-06-24 14:47:34",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542513,
+   "latitude": 31.202266,
+   "speed": 16,
+   "direction": 150,
+   "time": "2024-06-24 14:47:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54241,
+   "latitude": 31.20243,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:47:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54241,
+   "latitude": 31.202425,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:47:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5424,
+   "latitude": 31.202428,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:46:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542385,
+   "latitude": 31.202435,
+   "speed": 3,
+   "direction": 150,
+   "time": "2024-06-24 14:46:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.541906,
+   "latitude": 31.203165,
+   "speed": 44,
+   "direction": 150,
+   "time": "2024-06-24 14:46:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.541138,
+   "latitude": 31.204241,
+   "speed": 48,
+   "direction": 150,
+   "time": "2024-06-24 14:46:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540473,
+   "latitude": 31.205268,
+   "speed": 42,
+   "direction": 150,
+   "time": "2024-06-24 14:46:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53991,
+   "latitude": 31.206111,
+   "speed": 27,
+   "direction": 140,
+   "time": "2024-06-24 14:45:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539361,
+   "latitude": 31.206246,
+   "speed": 31,
+   "direction": 40,
+   "time": "2024-06-24 14:45:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538423,
+   "latitude": 31.205485,
+   "speed": 44,
+   "direction": 30,
+   "time": "2024-06-24 14:45:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537625,
+   "latitude": 31.204563,
+   "speed": 38,
+   "direction": 30,
+   "time": "2024-06-24 14:45:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537046,
+   "latitude": 31.204046,
+   "speed": 22,
+   "direction": 100,
+   "time": "2024-06-24 14:45:14",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536656,
+   "latitude": 31.204255,
+   "speed": 0,
+   "direction": 160,
+   "time": "2024-06-24 14:45:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536648,
+   "latitude": 31.204278,
+   "speed": 3,
+   "direction": 160,
+   "time": "2024-06-24 14:44:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536648,
+   "latitude": 31.204306,
+   "speed": 0,
+   "direction": 40,
+   "time": "2024-06-24 14:44:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536601,
+   "latitude": 31.204278,
+   "speed": 0,
+   "direction": 230,
+   "time": "2024-06-24 14:44:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536601,
+   "latitude": 31.20427,
+   "speed": 0,
+   "direction": 230,
+   "time": "2024-06-24 14:44:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536605,
+   "latitude": 31.204273,
+   "speed": 5,
+   "direction": 230,
+   "time": "2024-06-24 14:44:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536871,
+   "latitude": 31.204163,
+   "speed": 16,
+   "direction": 290,
+   "time": "2024-06-24 14:44:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537243,
+   "latitude": 31.204178,
+   "speed": 3,
+   "direction": 210,
+   "time": "2024-06-24 14:43:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537506,
+   "latitude": 31.20446,
+   "speed": 22,
+   "direction": 210,
+   "time": "2024-06-24 14:43:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537951,
+   "latitude": 31.204973,
+   "speed": 29,
+   "direction": 210,
+   "time": "2024-06-24 14:43:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53829,
+   "latitude": 31.20536,
+   "speed": 11,
+   "direction": 200,
+   "time": "2024-06-24 14:43:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538313,
+   "latitude": 31.205456,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:43:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538315,
+   "latitude": 31.20547,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:42:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538331,
+   "latitude": 31.205475,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:42:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538336,
+   "latitude": 31.205476,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:42:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53833,
+   "latitude": 31.205475,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:42:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53834,
+   "latitude": 31.205473,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:42:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538345,
+   "latitude": 31.205478,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:42:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538341,
+   "latitude": 31.205475,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:41:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538335,
+   "latitude": 31.205465,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:41:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538336,
+   "latitude": 31.20546,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:41:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53832,
+   "latitude": 31.205461,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:41:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538306,
+   "latitude": 31.205471,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:41:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5383,
+   "latitude": 31.205478,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:41:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538298,
+   "latitude": 31.205485,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:40:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538296,
+   "latitude": 31.205495,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:40:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538296,
+   "latitude": 31.205505,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:40:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538298,
+   "latitude": 31.205513,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:40:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538305,
+   "latitude": 31.205508,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:40:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538308,
+   "latitude": 31.205505,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:40:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538311,
+   "latitude": 31.205505,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:39:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53833,
+   "latitude": 31.205496,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:39:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538345,
+   "latitude": 31.205495,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:39:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53835,
+   "latitude": 31.205501,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:39:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538343,
+   "latitude": 31.2055,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:39:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538335,
+   "latitude": 31.205503,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:39:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538343,
+   "latitude": 31.205508,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:38:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538341,
+   "latitude": 31.205501,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:38:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538343,
+   "latitude": 31.205503,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:38:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53834,
+   "latitude": 31.205503,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:38:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538333,
+   "latitude": 31.205505,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:38:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538335,
+   "latitude": 31.20551,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:37:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538336,
+   "latitude": 31.205513,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:37:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538341,
+   "latitude": 31.205515,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:37:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538351,
+   "latitude": 31.205526,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:37:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53836,
+   "latitude": 31.20553,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:37:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538358,
+   "latitude": 31.205528,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:37:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538353,
+   "latitude": 31.20553,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:36:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53834,
+   "latitude": 31.205531,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:36:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538335,
+   "latitude": 31.205525,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:36:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538331,
+   "latitude": 31.205525,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 14:36:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538566,
+   "latitude": 31.205745,
+   "speed": 22,
+   "direction": 230,
+   "time": "2024-06-24 14:36:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539161,
+   "latitude": 31.206163,
+   "speed": 31,
+   "direction": 220,
+   "time": "2024-06-24 14:36:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539728,
+   "latitude": 31.20646,
+   "speed": 14,
+   "direction": 290,
+   "time": "2024-06-24 14:35:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539841,
+   "latitude": 31.2064,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:35:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539845,
+   "latitude": 31.2064,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:35:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539845,
+   "latitude": 31.206386,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:35:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539833,
+   "latitude": 31.206381,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:35:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539833,
+   "latitude": 31.206385,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:35:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539836,
+   "latitude": 31.206385,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:34:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539845,
+   "latitude": 31.20637,
+   "speed": 0,
+   "direction": 320,
+   "time": "2024-06-24 14:34:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539916,
+   "latitude": 31.206296,
+   "speed": 9,
+   "direction": 330,
+   "time": "2024-06-24 14:34:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539998,
+   "latitude": 31.206173,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:34:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540006,
+   "latitude": 31.206168,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:34:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540006,
+   "latitude": 31.20617,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:34:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540081,
+   "latitude": 31.206066,
+   "speed": 25,
+   "direction": 330,
+   "time": "2024-06-24 14:33:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540801,
+   "latitude": 31.20503,
+   "speed": 59,
+   "direction": 320,
+   "time": "2024-06-24 14:33:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5417,
+   "latitude": 31.203683,
+   "speed": 59,
+   "direction": 320,
+   "time": "2024-06-24 14:33:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542498,
+   "latitude": 31.202471,
+   "speed": 48,
+   "direction": 320,
+   "time": "2024-06-24 14:33:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543026,
+   "latitude": 31.201495,
+   "speed": 38,
+   "direction": 330,
+   "time": "2024-06-24 14:33:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543195,
+   "latitude": 31.201143,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:33:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543221,
+   "latitude": 31.201128,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:32:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543336,
+   "latitude": 31.200895,
+   "speed": 24,
+   "direction": 330,
+   "time": "2024-06-24 14:32:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543658,
+   "latitude": 31.200225,
+   "speed": 38,
+   "direction": 330,
+   "time": "2024-06-24 14:32:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544016,
+   "latitude": 31.199418,
+   "speed": 24,
+   "direction": 330,
+   "time": "2024-06-24 14:32:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54442,
+   "latitude": 31.198541,
+   "speed": 48,
+   "direction": 330,
+   "time": "2024-06-24 14:32:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544983,
+   "latitude": 31.197371,
+   "speed": 44,
+   "direction": 340,
+   "time": "2024-06-24 14:32:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545416,
+   "latitude": 31.196473,
+   "speed": 31,
+   "direction": 330,
+   "time": "2024-06-24 14:31:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5457,
+   "latitude": 31.195843,
+   "speed": 14,
+   "direction": 340,
+   "time": "2024-06-24 14:31:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545745,
+   "latitude": 31.195746,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:31:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545743,
+   "latitude": 31.195755,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:31:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545738,
+   "latitude": 31.19575,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:31:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545741,
+   "latitude": 31.195735,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:31:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545738,
+   "latitude": 31.195725,
+   "speed": 0,
+   "direction": 330,
+   "time": "2024-06-24 14:30:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545845,
+   "latitude": 31.195495,
+   "speed": 29,
+   "direction": 330,
+   "time": "2024-06-24 14:30:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546176,
+   "latitude": 31.194686,
+   "speed": 24,
+   "direction": 340,
+   "time": "2024-06-24 14:30:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546558,
+   "latitude": 31.19396,
+   "speed": 46,
+   "direction": 330,
+   "time": "2024-06-24 14:30:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547108,
+   "latitude": 31.19296,
+   "speed": 27,
+   "direction": 330,
+   "time": "2024-06-24 14:30:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54743,
+   "latitude": 31.192735,
+   "speed": 9,
+   "direction": 250,
+   "time": "2024-06-24 14:30:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548103,
+   "latitude": 31.192893,
+   "speed": 31,
+   "direction": 240,
+   "time": "2024-06-24 14:29:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548825,
+   "latitude": 31.193078,
+   "speed": 22,
+   "direction": 250,
+   "time": "2024-06-24 14:29:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549265,
+   "latitude": 31.193276,
+   "speed": 14,
+   "direction": 180,
+   "time": "2024-06-24 14:29:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549183,
+   "latitude": 31.19367,
+   "speed": 11,
+   "direction": 160,
+   "time": "2024-06-24 14:29:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549163,
+   "latitude": 31.193773,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:29:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549175,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:29:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549186,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:28:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549193,
+   "latitude": 31.193785,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:28:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549196,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:28:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549211,
+   "latitude": 31.193785,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:28:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549225,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:28:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549228,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:28:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549228,
+   "latitude": 31.19378,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:27:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549228,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:27:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54922,
+   "latitude": 31.193781,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:27:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549201,
+   "latitude": 31.193776,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:27:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549185,
+   "latitude": 31.193778,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:27:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549175,
+   "latitude": 31.19378,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:27:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549146,
+   "latitude": 31.193783,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:26:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549141,
+   "latitude": 31.193791,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:26:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549111,
+   "latitude": 31.193793,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:26:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549103,
+   "latitude": 31.193786,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:26:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549121,
+   "latitude": 31.193771,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:26:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549158,
+   "latitude": 31.193756,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:26:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5492,
+   "latitude": 31.193745,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:25:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549201,
+   "latitude": 31.193753,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:25:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549176,
+   "latitude": 31.193763,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:25:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549151,
+   "latitude": 31.193768,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:25:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549145,
+   "latitude": 31.19377,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:25:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549156,
+   "latitude": 31.193788,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 14:25:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549151,
+   "latitude": 31.193841,
+   "speed": 5,
+   "direction": 160,
+   "time": "2024-06-24 14:24:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549085,
+   "latitude": 31.194076,
+   "speed": 9,
+   "direction": 170,
+   "time": "2024-06-24 14:24:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548966,
+   "latitude": 31.19446,
+   "speed": 18,
+   "direction": 160,
+   "time": "2024-06-24 14:24:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548803,
+   "latitude": 31.194758,
+   "speed": 3,
+   "direction": 110,
+   "time": "2024-06-24 14:24:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548668,
+   "latitude": 31.194776,
+   "speed": 16,
+   "direction": 80,
+   "time": "2024-06-24 14:24:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54781,
+   "latitude": 31.194635,
+   "speed": 29,
+   "direction": 70,
+   "time": "2024-06-24 14:24:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54695,
+   "latitude": 31.194465,
+   "speed": 29,
+   "direction": 70,
+   "time": "2024-06-24 14:23:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54654,
+   "latitude": 31.194261,
+   "speed": 14,
+   "direction": 350,
+   "time": "2024-06-24 14:23:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54679,
+   "latitude": 31.193711,
+   "speed": 33,
+   "direction": 330,
+   "time": "2024-06-24 14:23:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547131,
+   "latitude": 31.193051,
+   "speed": 24,
+   "direction": 330,
+   "time": "2024-06-24 14:23:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547471,
+   "latitude": 31.19281,
+   "speed": 11,
+   "direction": 260,
+   "time": "2024-06-24 14:23:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54798,
+   "latitude": 31.192925,
+   "speed": 16,
+   "direction": 250,
+   "time": "2024-06-24 14:23:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548548,
+   "latitude": 31.193038,
+   "speed": 20,
+   "direction": 250,
+   "time": "2024-06-24 14:22:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549118,
+   "latitude": 31.193153,
+   "speed": 18,
+   "direction": 250,
+   "time": "2024-06-24 14:22:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549286,
+   "latitude": 31.193345,
+   "speed": 13,
+   "direction": 160,
+   "time": "2024-06-24 14:22:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549155,
+   "latitude": 31.19381,
+   "speed": 20,
+   "direction": 160,
+   "time": "2024-06-24 14:22:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548958,
+   "latitude": 31.194336,
+   "speed": 16,
+   "direction": 160,
+   "time": "2024-06-24 14:22:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548855,
+   "latitude": 31.194658,
+   "speed": 9,
+   "direction": 150,
+   "time": "2024-06-24 14:22:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548688,
+   "latitude": 31.195088,
+   "speed": 22,
+   "direction": 160,
+   "time": "2024-06-24 14:21:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548513,
+   "latitude": 31.195625,
+   "speed": 20,
+   "direction": 160,
+   "time": "2024-06-24 14:21:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548308,
+   "latitude": 31.19623,
+   "speed": 24,
+   "direction": 160,
+   "time": "2024-06-24 14:21:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547981,
+   "latitude": 31.196465,
+   "speed": 22,
+   "direction": 70,
+   "time": "2024-06-24 14:21:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547258,
+   "latitude": 31.196303,
+   "speed": 22,
+   "direction": 70,
+   "time": "2024-06-24 14:21:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546611,
+   "latitude": 31.196131,
+   "speed": 24,
+   "direction": 70,
+   "time": "2024-06-24 14:21:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546008,
+   "latitude": 31.195968,
+   "speed": 13,
+   "direction": 70,
+   "time": "2024-06-24 14:20:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545828,
+   "latitude": 31.195765,
+   "speed": 16,
+   "direction": 340,
+   "time": "2024-06-24 14:20:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546053,
+   "latitude": 31.195206,
+   "speed": 22,
+   "direction": 330,
+   "time": "2024-06-24 14:20:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546265,
+   "latitude": 31.194675,
+   "speed": 16,
+   "direction": 330,
+   "time": "2024-06-24 14:20:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546383,
+   "latitude": 31.194428,
+   "speed": 5,
+   "direction": 290,
+   "time": "2024-06-24 14:20:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546685,
+   "latitude": 31.194471,
+   "speed": 16,
+   "direction": 250,
+   "time": "2024-06-24 14:20:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547451,
+   "latitude": 31.1946,
+   "speed": 31,
+   "direction": 250,
+   "time": "2024-06-24 14:19:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54832,
+   "latitude": 31.194768,
+   "speed": 24,
+   "direction": 250,
+   "time": "2024-06-24 14:19:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54891,
+   "latitude": 31.194878,
+   "speed": 14,
+   "direction": 250,
+   "time": "2024-06-24 14:19:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549038,
+   "latitude": 31.194896,
+   "speed": 0,
+   "direction": 250,
+   "time": "2024-06-24 14:19:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549178,
+   "latitude": 31.194911,
+   "speed": 18,
+   "direction": 250,
+   "time": "2024-06-24 14:19:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549906,
+   "latitude": 31.195036,
+   "speed": 27,
+   "direction": 250,
+   "time": "2024-06-24 14:19:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550748,
+   "latitude": 31.195193,
+   "speed": 29,
+   "direction": 260,
+   "time": "2024-06-24 14:18:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551638,
+   "latitude": 31.195371,
+   "speed": 29,
+   "direction": 250,
+   "time": "2024-06-24 14:18:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552526,
+   "latitude": 31.195526,
+   "speed": 31,
+   "direction": 250,
+   "time": "2024-06-24 14:18:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.553531,
+   "latitude": 31.195703,
+   "speed": 38,
+   "direction": 250,
+   "time": "2024-06-24 14:18:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.554493,
+   "latitude": 31.195871,
+   "speed": 22,
+   "direction": 260,
+   "time": "2024-06-24 14:18:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.555081,
+   "latitude": 31.195948,
+   "speed": 20,
+   "direction": 260,
+   "time": "2024-06-24 14:18:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.556046,
+   "latitude": 31.19605,
+   "speed": 38,
+   "direction": 260,
+   "time": "2024-06-24 14:17:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557211,
+   "latitude": 31.196138,
+   "speed": 31,
+   "direction": 260,
+   "time": "2024-06-24 14:17:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557891,
+   "latitude": 31.196201,
+   "speed": 11,
+   "direction": 260,
+   "time": "2024-06-24 14:17:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557935,
+   "latitude": 31.196188,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 14:17:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557926,
+   "latitude": 31.196181,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 14:17:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557926,
+   "latitude": 31.196183,
+   "speed": 3,
+   "direction": 260,
+   "time": "2024-06-24 14:17:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558578,
+   "latitude": 31.196228,
+   "speed": 29,
+   "direction": 260,
+   "time": "2024-06-24 14:16:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560455,
+   "latitude": 31.196495,
+   "speed": 22,
+   "direction": 210,
+   "time": "2024-06-24 14:16:31",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560666,
+   "latitude": 31.197113,
+   "speed": 31,
+   "direction": 180,
+   "time": "2024-06-24 14:16:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560588,
+   "latitude": 31.198,
+   "speed": 35,
+   "direction": 170,
+   "time": "2024-06-24 14:16:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560473,
+   "latitude": 31.19862,
+   "speed": 11,
+   "direction": 170,
+   "time": "2024-06-24 14:16:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560051,
+   "latitude": 31.19872,
+   "speed": 25,
+   "direction": 80,
+   "time": "2024-06-24 14:15:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.559305,
+   "latitude": 31.198615,
+   "speed": 16,
+   "direction": 70,
+   "time": "2024-06-24 14:15:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558691,
+   "latitude": 31.1985,
+   "speed": 27,
+   "direction": 70,
+   "time": "2024-06-24 14:15:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557725,
+   "latitude": 31.198365,
+   "speed": 27,
+   "direction": 70,
+   "time": "2024-06-24 14:15:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557246,
+   "latitude": 31.19829,
+   "speed": 5,
+   "direction": 10,
+   "time": "2024-06-24 14:15:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557256,
+   "latitude": 31.198075,
+   "speed": 3,
+   "direction": 350,
+   "time": "2024-06-24 14:15:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55736,
+   "latitude": 31.197596,
+   "speed": 27,
+   "direction": 350,
+   "time": "2024-06-24 14:14:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.55749,
+   "latitude": 31.196781,
+   "speed": 35,
+   "direction": 350,
+   "time": "2024-06-24 14:14:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557636,
+   "latitude": 31.195951,
+   "speed": 27,
+   "direction": 350,
+   "time": "2024-06-24 14:14:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557748,
+   "latitude": 31.195261,
+   "speed": 29,
+   "direction": 350,
+   "time": "2024-06-24 14:14:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557855,
+   "latitude": 31.194606,
+   "speed": 20,
+   "direction": 350,
+   "time": "2024-06-24 14:14:11",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557893,
+   "latitude": 31.194375,
+   "speed": 5,
+   "direction": 350,
+   "time": "2024-06-24 14:14:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557966,
+   "latitude": 31.19405,
+   "speed": 14,
+   "direction": 340,
+   "time": "2024-06-24 14:13:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558091,
+   "latitude": 31.193868,
+   "speed": 1,
+   "direction": 350,
+   "time": "2024-06-24 14:13:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558083,
+   "latitude": 31.193881,
+   "speed": 0,
+   "direction": 350,
+   "time": "2024-06-24 14:13:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558038,
+   "latitude": 31.193805,
+   "speed": 7,
+   "direction": 80,
+   "time": "2024-06-24 14:13:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557991,
+   "latitude": 31.193938,
+   "speed": 18,
+   "direction": 160,
+   "time": "2024-06-24 14:13:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557856,
+   "latitude": 31.194485,
+   "speed": 20,
+   "direction": 170,
+   "time": "2024-06-24 14:13:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557768,
+   "latitude": 31.194935,
+   "speed": 9,
+   "direction": 170,
+   "time": "2024-06-24 14:12:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557743,
+   "latitude": 31.195096,
+   "speed": 16,
+   "direction": 170,
+   "time": "2024-06-24 14:12:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.557675,
+   "latitude": 31.195741,
+   "speed": 27,
+   "direction": 170,
+   "time": "2024-06-24 14:12:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5577,
+   "latitude": 31.196151,
+   "speed": 16,
+   "direction": 240,
+   "time": "2024-06-24 14:12:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.558465,
+   "latitude": 31.196248,
+   "speed": 33,
+   "direction": 260,
+   "time": "2024-06-24 14:12:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.559523,
+   "latitude": 31.196345,
+   "speed": 35,
+   "direction": 260,
+   "time": "2024-06-24 14:12:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560448,
+   "latitude": 31.19643,
+   "speed": 22,
+   "direction": 260,
+   "time": "2024-06-24 14:11:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560855,
+   "latitude": 31.196455,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 14:11:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.560853,
+   "latitude": 31.196468,
+   "speed": 0,
+   "direction": 260,
+   "time": "2024-06-24 14:11:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56138,
+   "latitude": 31.196548,
+   "speed": 35,
+   "direction": 260,
+   "time": "2024-06-24 14:11:21",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.562398,
+   "latitude": 31.1966,
+   "speed": 33,
+   "direction": 260,
+   "time": "2024-06-24 14:11:11",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.563386,
+   "latitude": 31.196708,
+   "speed": 35,
+   "direction": 260,
+   "time": "2024-06-24 14:11:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.564378,
+   "latitude": 31.19681,
+   "speed": 35,
+   "direction": 260,
+   "time": "2024-06-24 14:10:51",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56536,
+   "latitude": 31.196963,
+   "speed": 29,
+   "direction": 260,
+   "time": "2024-06-24 14:10:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566266,
+   "latitude": 31.19705,
+   "speed": 31,
+   "direction": 260,
+   "time": "2024-06-24 14:10:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.56708,
+   "latitude": 31.197166,
+   "speed": 16,
+   "direction": 260,
+   "time": "2024-06-24 14:10:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567236,
+   "latitude": 31.197476,
+   "speed": 27,
+   "direction": 170,
+   "time": "2024-06-24 14:10:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.567075,
+   "latitude": 31.198286,
+   "speed": 35,
+   "direction": 170,
+   "time": "2024-06-24 14:10:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566906,
+   "latitude": 31.199108,
+   "speed": 27,
+   "direction": 160,
+   "time": "2024-06-24 14:09:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566721,
+   "latitude": 31.199548,
+   "speed": 13,
+   "direction": 100,
+   "time": "2024-06-24 14:09:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566413,
+   "latitude": 31.199531,
+   "speed": 1,
+   "direction": 80,
+   "time": "2024-06-24 14:09:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566406,
+   "latitude": 31.199511,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 14:09:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566411,
+   "latitude": 31.199513,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 14:09:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.566411,
+   "latitude": 31.199521,
+   "speed": 0,
+   "direction": 80,
+   "time": "2024-06-24 14:09:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5661,
+   "latitude": 31.19949,
+   "speed": 13,
+   "direction": 80,
+   "time": "2024-06-24 14:08:51",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.565715,
+   "latitude": 31.199436,
+   "speed": 14,
+   "direction": 70,
+   "time": "2024-06-24 14:08:41",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.564961,
+   "latitude": 31.199356,
+   "speed": 37,
+   "direction": 70,
+   "time": "2024-06-24 14:08:31",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.552445,
+   "latitude": 31.197668,
+   "speed": 31,
+   "direction": 70,
+   "time": "2024-06-24 14:04:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.551566,
+   "latitude": 31.19743,
+   "speed": 29,
+   "direction": 70,
+   "time": "2024-06-24 14:04:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.550665,
+   "latitude": 31.197201,
+   "speed": 31,
+   "direction": 70,
+   "time": "2024-06-24 14:04:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54978,
+   "latitude": 31.196955,
+   "speed": 31,
+   "direction": 60,
+   "time": "2024-06-24 14:04:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.549038,
+   "latitude": 31.196735,
+   "speed": 22,
+   "direction": 70,
+   "time": "2024-06-24 14:03:51",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.548378,
+   "latitude": 31.196571,
+   "speed": 24,
+   "direction": 70,
+   "time": "2024-06-24 14:03:41",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.547671,
+   "latitude": 31.196426,
+   "speed": 20,
+   "direction": 70,
+   "time": "2024-06-24 14:03:31",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.546946,
+   "latitude": 31.196208,
+   "speed": 27,
+   "direction": 70,
+   "time": "2024-06-24 14:03:21",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54624,
+   "latitude": 31.196041,
+   "speed": 18,
+   "direction": 70,
+   "time": "2024-06-24 14:03:11",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545856,
+   "latitude": 31.195956,
+   "speed": 18,
+   "direction": 80,
+   "time": "2024-06-24 14:03:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545515,
+   "latitude": 31.196225,
+   "speed": 13,
+   "direction": 150,
+   "time": "2024-06-24 14:02:51",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545465,
+   "latitude": 31.19628,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:02:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545475,
+   "latitude": 31.196275,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:02:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54547,
+   "latitude": 31.196268,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:02:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545458,
+   "latitude": 31.196266,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:02:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545431,
+   "latitude": 31.19629,
+   "speed": 7,
+   "direction": 150,
+   "time": "2024-06-24 14:02:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.545013,
+   "latitude": 31.197108,
+   "speed": 48,
+   "direction": 150,
+   "time": "2024-06-24 14:01:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544488,
+   "latitude": 31.198165,
+   "speed": 40,
+   "direction": 150,
+   "time": "2024-06-24 14:01:41",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.544125,
+   "latitude": 31.198926,
+   "speed": 35,
+   "direction": 160,
+   "time": "2024-06-24 14:01:31",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543625,
+   "latitude": 31.200096,
+   "speed": 51,
+   "direction": 150,
+   "time": "2024-06-24 14:01:21",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.543085,
+   "latitude": 31.201281,
+   "speed": 44,
+   "direction": 150,
+   "time": "2024-06-24 14:01:11",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542625,
+   "latitude": 31.202083,
+   "speed": 24,
+   "direction": 150,
+   "time": "2024-06-24 14:01:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.54249,
+   "latitude": 31.202313,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:00:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542488,
+   "latitude": 31.202313,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:00:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542486,
+   "latitude": 31.202306,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:00:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542475,
+   "latitude": 31.2023,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:00:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542476,
+   "latitude": 31.20231,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:00:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542486,
+   "latitude": 31.20232,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 14:00:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542485,
+   "latitude": 31.202326,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 13:59:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542465,
+   "latitude": 31.202321,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 13:59:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542445,
+   "latitude": 31.202315,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 13:59:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542431,
+   "latitude": 31.20231,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 13:59:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542425,
+   "latitude": 31.202303,
+   "speed": 0,
+   "direction": 150,
+   "time": "2024-06-24 13:59:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.542198,
+   "latitude": 31.202638,
+   "speed": 35,
+   "direction": 150,
+   "time": "2024-06-24 13:59:01",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.541455,
+   "latitude": 31.203708,
+   "speed": 53,
+   "direction": 140,
+   "time": "2024-06-24 13:58:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540673,
+   "latitude": 31.204841,
+   "speed": 50,
+   "direction": 150,
+   "time": "2024-06-24 13:58:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540016,
+   "latitude": 31.205841,
+   "speed": 37,
+   "direction": 150,
+   "time": "2024-06-24 13:58:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539571,
+   "latitude": 31.206298,
+   "speed": 20,
+   "direction": 50,
+   "time": "2024-06-24 13:58:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538971,
+   "latitude": 31.20589,
+   "speed": 27,
+   "direction": 40,
+   "time": "2024-06-24 13:58:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538753,
+   "latitude": 31.205476,
+   "speed": 9,
+   "direction": 330,
+   "time": "2024-06-24 13:58:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53894,
+   "latitude": 31.205161,
+   "speed": 25,
+   "direction": 320,
+   "time": "2024-06-24 13:57:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539493,
+   "latitude": 31.204336,
+   "speed": 37,
+   "direction": 320,
+   "time": "2024-06-24 13:57:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.539961,
+   "latitude": 31.203518,
+   "speed": 27,
+   "direction": 330,
+   "time": "2024-06-24 13:57:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540316,
+   "latitude": 31.202896,
+   "speed": 25,
+   "direction": 330,
+   "time": "2024-06-24 13:57:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.540351,
+   "latitude": 31.202225,
+   "speed": 25,
+   "direction": 50,
+   "time": "2024-06-24 13:57:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538598,
+   "latitude": 31.201548,
+   "speed": 31,
+   "direction": 70,
+   "time": "2024-06-24 13:56:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537623,
+   "latitude": 31.20138,
+   "speed": 35,
+   "direction": 80,
+   "time": "2024-06-24 13:56:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535085,
+   "latitude": 31.201685,
+   "speed": 27,
+   "direction": 180,
+   "time": "2024-06-24 13:56:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535136,
+   "latitude": 31.202365,
+   "speed": 18,
+   "direction": 200,
+   "time": "2024-06-24 13:56:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535573,
+   "latitude": 31.202586,
+   "speed": 11,
+   "direction": 250,
+   "time": "2024-06-24 13:55:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535685,
+   "latitude": 31.202603,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 13:55:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535686,
+   "latitude": 31.202616,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 13:55:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535691,
+   "latitude": 31.202645,
+   "speed": 0,
+   "direction": 240,
+   "time": "2024-06-24 13:55:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.535736,
+   "latitude": 31.202656,
+   "speed": 9,
+   "direction": 230,
+   "time": "2024-06-24 13:55:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536216,
+   "latitude": 31.202958,
+   "speed": 25,
+   "direction": 210,
+   "time": "2024-06-24 13:55:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53673,
+   "latitude": 31.203556,
+   "speed": 35,
+   "direction": 210,
+   "time": "2024-06-24 13:54:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537311,
+   "latitude": 31.204235,
+   "speed": 27,
+   "direction": 210,
+   "time": "2024-06-24 13:54:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537758,
+   "latitude": 31.204761,
+   "speed": 25,
+   "direction": 210,
+   "time": "2024-06-24 13:54:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53812,
+   "latitude": 31.2052,
+   "speed": 11,
+   "direction": 210,
+   "time": "2024-06-24 13:54:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538298,
+   "latitude": 31.205443,
+   "speed": 3,
+   "direction": 190,
+   "time": "2024-06-24 13:54:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538311,
+   "latitude": 31.205466,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:54:03",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538308,
+   "latitude": 31.205468,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:53:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538311,
+   "latitude": 31.205465,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:53:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538325,
+   "latitude": 31.205471,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:53:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538321,
+   "latitude": 31.205471,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:53:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53831,
+   "latitude": 31.205483,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:53:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.5383,
+   "latitude": 31.205496,
+   "speed": 0,
+   "direction": 210,
+   "time": "2024-06-24 13:53:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538276,
+   "latitude": 31.205498,
+   "speed": 1,
+   "direction": 210,
+   "time": "2024-06-24 13:52:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538348,
+   "latitude": 31.205621,
+   "speed": 3,
+   "direction": 190,
+   "time": "2024-06-24 13:52:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538221,
+   "latitude": 31.205875,
+   "speed": 14,
+   "direction": 140,
+   "time": "2024-06-24 13:52:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538098,
+   "latitude": 31.20599,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 13:52:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.538086,
+   "latitude": 31.205993,
+   "speed": 0,
+   "direction": 0,
+   "time": "2024-06-24 13:52:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537835,
+   "latitude": 31.206251,
+   "speed": 24,
+   "direction": 130,
+   "time": "2024-06-24 13:52:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537246,
+   "latitude": 31.206673,
+   "speed": 16,
+   "direction": 130,
+   "time": "2024-06-24 13:51:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536998,
+   "latitude": 31.206891,
+   "speed": 1,
+   "direction": 80,
+   "time": "2024-06-24 13:51:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536973,
+   "latitude": 31.2069,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:51:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536968,
+   "latitude": 31.206906,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:51:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536975,
+   "latitude": 31.206921,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:51:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53699,
+   "latitude": 31.206931,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:51:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537,
+   "latitude": 31.206936,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:52",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.53701,
+   "latitude": 31.206948,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:42",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537015,
+   "latitude": 31.206958,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:32",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537008,
+   "latitude": 31.206941,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:22",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537,
+   "latitude": 31.206913,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:12",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537015,
+   "latitude": 31.206945,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.537016,
+   "latitude": 31.206953,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:50:02",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536933,
+   "latitude": 31.20683,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:49:53",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536933,
+   "latitude": 31.20683,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:49:43",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536933,
+   "latitude": 31.20683,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:49:33",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536933,
+   "latitude": 31.20683,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:49:23",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536933,
+   "latitude": 31.20683,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:49:13",
+   "currentPosition": ""
+ },
+ {
+   "number": "沪BTJ118",
+   "longitude": 121.536933,
+   "latitude": 31.20683,
+   "speed": 0,
+   "direction": 120,
+   "time": "2024-06-24 13:49:04",
+   "currentPosition": ""
+ }
+]

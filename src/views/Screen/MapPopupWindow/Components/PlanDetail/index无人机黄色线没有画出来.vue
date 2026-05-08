@@ -1,0 +1,326 @@
+<template>
+  <div class="plan-detail-pop">
+    <PopTitle>工单详情</PopTitle>
+    <el-scrollbar style="height: 1200px">
+      <div class="body-con">
+        <RowItem title="工单名称:" :text="detailValue?.name || '--'"></RowItem>
+        <RowItem title="路线名称:" :text="detailValue?.inspectionRoadName || '--'"></RowItem>
+        <RowItem
+          title="计划起止时间:"
+          :text="`${detailValue?.planStartDate ? moment(detailValue.planStartDate).format('YYYY-MM-DD HH:mm:ss') : '--'}~${
+            detailValue?.planEndDate ? moment(detailValue.planEndDate).format('YYYY-MM-DD HH:mm:ss') : '--'
+          }`"></RowItem>
+        <RowItem
+          title="实际起止时间:"
+          :text="`${detailValue?.realStartDate ? moment(detailValue.realStartDate).format('YYYY-MM-DD HH:mm:ss') : '--'}~${
+            detailValue?.realEndDate ? moment(detailValue.realEndDate).format('YYYY-MM-DD HH:mm:ss') : '--'
+          }`"></RowItem>
+        <RowItem title="巡检车辆:" v-if="detailValue?.inspectionType !='wrj'" :text="detailValue?.carPlate || '--'"></RowItem>
+        <RowItem title="巡检设备:" :text="detailValue?.deviceName || '--'"></RowItem>
+        <RowItem title="巡检人员:" :text="detailValue?.inspectUserName || '--'"></RowItem>
+        <RowItem title="计划里程:" :text="detailValue?.length ? (detailValue.length / 1000).toFixed(2) + 'KM' : '--'"></RowItem>
+        <RowItem title="有效里程:" :text="detailValue?.effectiveLength ? (detailValue.effectiveLength / 1000).toFixed(2) + 'KM' : '--'"></RowItem>
+        <RowItem title="覆盖率:" :text="detailValue?.inspectionRoadCoverageRate !== undefined && detailValue?.inspectionRoadCoverageRate !== null ? detailValue.inspectionRoadCoverageRate + '%' : '--'"></RowItem>
+
+        <!-- <RowItem title="巡检类型:" :text="lib.utils.getNameByCode(detailValue?.inspectionType, 'jhb_xjlx') || '--'"></RowItem>
+        <RowItem title="封闭类型:" :text="lib.utils.getNameByCode(detailValue?.closeType, 'jhb_fblx') || '--'"></RowItem>
+        <RowItem title="作业类型:" :text="lib.utils.getNameByCode(detailValue?.workType, 'jhb_zylx') || '--'"></RowItem>
+        <RowItem title="巡检路线:" :text="detailValue?.inspectionRoadName"></RowItem>
+        <RowItem title="巡检设备:" :text="detailValue?.deviceNames"></RowItem> -->
+        <div class="bottom-video" v-if="props.data?.type == '巡检车辆'">
+          <video src="@/assets/newVideo.mp4" width="100%" height="100%" controls="controls"></video>
+        </div>
+      </div>
+    </el-scrollbar>
+  </div>
+</template>
+
+<script setup>
+  import { onMounted, onUnmounted, reactive, ref } from 'vue'
+  import moment from 'moment'
+
+  import PopTitle from '../Components/popTitle/index.vue'
+  import RowItem from '../Components/RowItem/index.vue'
+
+  import GreenPoint from '@/assets/images/greenPoint.png'
+  import CarInspect from '@/assets/MapImg/MapPoint/carInspect.png'
+  // import DiseaseIcon from '@/assets/MapImg/MapPoint/DiseaseIcon.png'
+  import PersonInspect from '@/assets/MapImg/MapPoint/personInspect.png'
+  import UnVehicle from '@/assets/MapImg/MapPoint/unVehicle.png' // 非机动车巡检撒点图标
+
+  // import VioletDiseaseIcon from '@/assets/MapImg/MapPoint/violetDiseaseIcon.png'
+  import { clearEquipmentPoint, pauseIntervalEquipment5000, setEquipmentPoint, useOverView } from '@/hooks/useOverView.js'
+  // import { gcj02tobd09, wgs84tobd09 } from '@Common/utils/cesiumUtils/cesiumMethod.js'
+  import { gcj02tobd09, wgs84tobd09 } from '@/utils/cesiumUtils/cesiumMethod.js'
+  import lib from '@/utils/lib'
+  import listCarTrack from '@/utils/沪BTJ118.json'
+  import { createPopWindow, removeDialog } from '@/views/Screen/MapPopupWindow/MapPopWindow.js'
+  import { ElScrollbar } from 'element-plus'
+  // const { clearEquipmentPoint, setEquipmentPoint, pauseIntervalEquipment5000 } = useOverView()
+  const props = defineProps({
+    data: {
+      type: Object,
+      default: () => {}
+    }
+  })
+  const detailValue = ref(null)
+  // 路段 高德转百度
+  const transitionBaidu = (list) => {
+    list.forEach((_) => {
+      if (_.coordinate) {
+        let arr = JSON.parse(_.coordinate)[0]
+        let arrBaidu = []
+        arr.map((item) => {
+          arrBaidu.push(gcj02tobd09(item[0], item[1]))
+        })
+        _.coordinate = JSON.stringify([arrBaidu])
+      }
+    })
+    return list
+  }
+
+  // 设置轨迹
+  const bigScreenPlanById = (item, type) => {
+    let params = {}
+
+    if (type == '今日作业情况') {
+      params = {
+        inspectionPlanId: item.id || ''
+      }
+    } else if (item?.plateno) {
+      params = {
+        carPlate: item.plateno,
+        projectId: lib.store().screen.projectId
+      }
+    } else {
+      params = {
+        // deviceCode: item.deviceCode || item.deviceResourceCode,
+        // startDate: moment().format('YYYY-MM-DD 00:00:00'),
+        // endDate: moment().format('YYYY-MM-DD 23:59:59')
+        inspectionPlanId: item.id || '',
+        startDate: lib.store().screen.process.isRecall ? `${lib.store().screen.process.dateTime} 00:00:00` : moment().format('YYYY-MM-DD 00:00:00'),
+        endDate: lib.store().screen.process.isRecall ? lib.store().screen.process.nowDateTime : moment().format('YYYY-MM-DD 23:59:59')
+      }
+      if (item.relationType == 'qlhxjsb') {
+        // 车
+        params.deviceCode = item.relationCode
+      } else if (item.rydwk == 'rydwk') {
+        // 人
+        params.deviceCode = item.deviceCode
+      }
+    }
+    // const params = {
+    //   startDate: '2023-11-13 00:00:00',
+    //   endDate: '2024-11-25 23:59:59',
+    //   carPlate: '沪BTJ118',
+    //   projectId: 58
+    // }
+    lib.api.overViewPageApi[item.relationType == 'qlhxjsb' ? 'inspectionPlanByDeviceCode' : 'bigScreenPlanById'](params).then(async (res) => {
+      if (res.success) {
+        detailValue.value = res.result
+        pauseIntervalEquipment5000() // 停止倒计时
+        // clearEquipmentPoint() // 清除设备点
+        if (!Object.keys(res.result).length) return
+
+        // const carList = res.result.deviceList.filter((item) => item.deviceTypeCode == 'qlhxjsb')
+        // const personList = res.result.deviceList.filter((item) => item.deviceTypeCode == 'rydwk')
+        // const carList = res.result?.carList || []
+        // const personList = res.result.deviceList.filter((item) => item.deviceTypeCode == 'rydwk')
+        // 调用 getHistoryLocation 获取设备轨迹
+        if (res.result.realStartDate) {
+          await getHistoryLocation(res.result)
+        }
+        // 设置巡检路线
+        setLine(res.result, type)
+        getOriDiseaseListApi(res.result.id) // 关联病害撒点
+        // 工单开始了再撒设备点
+        // if (res.result?.status == 'zxz' || res.result?.status == 'ywc') {
+        //   setEquipmentPoint({ list: carList, icon: 'carPoint', tag: 'carPoint', type: '巡检车辆' })
+        //   setEquipmentPoint({ list: personList, icon: 'personPoint', tag: 'PersonPoint', type: '巡检人员' })
+        // }
+      }
+    })
+  }
+
+  // 设置巡检路线
+  const setLine = (res, type) => {
+    if (!res?.structureResourceList) return
+
+    const structureResourceList = transitionBaidu(res.structureResourceList)
+    // 轨迹 描线
+    const evaluateLineData = {
+      type: 'FeatureCollection',
+      features: []
+    }
+    structureResourceList.forEach((item) => {
+      // 安全检查：只有当 coordinate 存在且解析后有内容时才添加
+      if (item.coordinate) {
+        try {
+          const coords = JSON.parse(item.coordinate)[0]
+          if (coords && coords.length > 0) {
+            evaluateLineData.features.push({
+              type: 'Feature',
+              properties: {
+                name: 'inspectLine'
+              },
+              geometry: {
+                type: 'LineString',
+                coordinates: coords
+              }
+            })
+          }
+        } catch (e) {
+          console.error('解析坐标失败:', item.coordinate, e)
+        }
+      }
+    })
+    const lineOptions = {
+      enablePicked: false,
+      autoSelect: false,
+      style: {
+        strokeWeight: 10,
+        strokeColor: type == '无人机' ? '#6f1dad' : '#F5D244'
+      }
+    }
+    lib.bmap.add({
+      mapType: 'BLiner',
+      tag: lib.enums.TagEnum.trackLine,
+      options: lineOptions,
+      layerData: evaluateLineData
+    })
+  }
+  //  MARK: 关联病害撒点
+  const getOriDiseaseListApi = (id) => {
+    if (!id) return
+    const params = {
+      // inspectionPlanId: 206
+      inspectionPlanId: id
+    }
+    lib.api.overViewPageApi.diseaseList({ params }).then((res) => {
+      if (res.success) {
+        let list = res.result.list.filter((item) => {
+          try {
+            return item.coordinate && JSON.parse(item.coordinate).length > 0
+          } catch (e) {
+            return false
+          }
+        })
+        if (!list.length) return
+        lib.bmap.add(
+          list.map((item) => {
+            const coordinate = JSON.parse(item.coordinate)
+            const bd = gcj02tobd09(coordinate[0] * 1, coordinate[1] * 1)
+            return {
+              mapType: 'BMarker',
+              tag: 'diseasePointOverViewLink',
+              position: { lng: bd[0], lat: bd[1] },
+              // icon: { imageUrl: item.diseaseSource == 'rgjc' ? PersonInspect : CarInspect, size: { width: 56, height: 85 } },
+              icon: {
+                imageUrl: (() => {
+                  const imageUrlMap = {
+                    rgjc: PersonInspect,
+                    znjc_fjdcd: UnVehicle
+                  }
+                  return imageUrlMap[item.diseaseSource] || CarInspect
+                })(),
+                size: { width: 56, height: 85 }
+              },
+              mouseover: (e) => {
+                createPopWindow(
+                  'DiseasePop',
+                  {
+                    left: e.pixel.x - 800 + 'px',
+                    top: e.pixel.y - 200 + 'px',
+                    tag: 'DiseasePop',
+                    closeFunc: () => {}
+                  },
+                  item
+                )
+              },
+              mouseout: (e) => {
+                removeDialog('DiseasePop')
+              }
+            }
+          })
+        )
+      }
+    })
+  }
+  // 获取设备轨迹
+  const getHistoryLocation = async (detailData) => {
+    console.log('detailData', detailData)
+    if (!detailData?.realStartDate) {
+      console.log('detailData?.realStartDate', detailData?.realStartDate)
+      return
+    }
+    if (!detailData?.deviceCode) {
+      console.log('detailData?.deviceCode', detailData?.deviceCode)
+      return
+    }
+    const params = {
+      deviceCode: detailData.deviceCode,
+      startDate: detailData.realStartDate,
+      endDate: detailData.realEndDate || moment().format('YYYY-MM-DD 23:59:59')
+    }
+    console.log('params', params)
+    await lib.api.overViewPageApi.getHistoryLocation(params).then((res) => {
+      if (res.success && res.result) {
+        lib.bmap.add(
+          res.result.map((item) => {
+            const bd = gcj02tobd09(item.longitude * 1, item.latitude * 1)
+            return {
+              mapType: 'BMarker',
+              tag: 'historyList',
+              position: { lng: bd[0], lat: bd[1] },
+              icon: { imageUrl: GreenPoint, size: { width: 26, height: 26 } }
+            }
+          })
+        )
+      }
+    })
+  }
+
+  // 清除关联信息
+  const clearRelevance = () => {
+    lib.bmap.removeByTag('diseasePointOverViewLink') // 清除关联的病害撒点
+    lib.bmap.removeByTag('trackLine') // 清除轨迹线路 巡检路线
+    lib.bmap.removeByTag('historyList') // 清除历史轨迹
+    lib.store().storeScreenOverView.diseaseIsVisible = true
+    lib.bmap.isShowLayer('diseasePointOverView', true) // 显示之前隐藏病害撒点
+  }
+  onMounted(() => {
+    // 隐藏病害撒点
+    lib.store().storeScreenOverView.diseaseIsVisible = false
+    lib.bmap.isShowLayer('diseasePointOverView', false)
+    bigScreenPlanById(props.data.item, props.data.type)
+  })
+  onUnmounted(() => {
+    clearRelevance()
+  })
+</script>
+
+<style scoped lang="scss">
+  .plan-detail-pop {
+    width: 600px;
+
+    // height: 1342.93px;
+    height: auto;
+    min-height: 1300px;
+
+    // -height: 1100px;
+    padding-bottom: 20px;
+
+    // height: 1200px;
+    color: #ffffff;
+    background: url('@/assets/MapPopupWindow/DiseaseDetailsBg.png') no-repeat center;
+    background-size: 100% 100%;
+    .body-con {
+      padding: 0 37px;
+      .bottom-video {
+        width: 100%;
+        height: 288px;
+        margin-top: 25px;
+      }
+    }
+  }
+</style>

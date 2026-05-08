@@ -1,0 +1,23 @@
+{
+    "allowJs": true,
+    "compilerOptions": {
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "./src/*"
+            ],
+            // "@Common/*":["./submodules/bigscreen-common/src"]
+        },
+        "target": "ES6"
+    },
+    "vueCompilerOptions": {
+        "target": 3
+    },
+    "include": [
+        "src/**/*",
+        // "submodules/bigscreen-common/src/**/*"
+    ],
+    "exclude": [
+        "node_modules","dist"
+    ]
+}

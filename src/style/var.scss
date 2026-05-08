@@ -1,0 +1,47 @@
+$screen-width: 3840px; //屏幕宽度 (16:9)
+// $screen-width: 7680px; // 屏幕宽度 (32:9)
+$screen-height: 2160px; // 屏幕高度
+
+$screen-top-height: 152px; // 顶部高度
+
+// $screen-left-width: 1028px; //左侧宽度
+$screen-left-width: 880px; // 左侧宽度
+// $screen-left-height: 1968px; //左侧高度
+$screen-left-height: 2008px; // 左侧高度
+
+// $screen-right-width: 1028px; //右侧宽度
+$screen-right-width: 880px; // 右侧宽度
+// $screen-right-height: 1968px; //右侧高度
+$screen-right-height: 2008px; // 右侧高度
+.scroll-bar-style {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+    background-color: #021348;
+  }
+  &::-webkit-scrollbar-track {
+    background-color: #021348;
+    border-radius: 10px;
+    box-shadow: inset 0 0 3px rgb(0.4 0 0 / 30%);
+  }
+  &::-webkit-scrollbar-thumb {
+    background-color: #07699a;
+    border-radius: 10px;
+    box-shadow: inset 0 0 3px rgb(0 0 0 / 30%);
+  }
+}
+body {
+  font-family: Alibaba-PuHuiTi;
+}
+.tooltip-font-size-20 {
+  font-size: 20px;
+  line-height:25px;
+}
+.tooltip-style {
+  max-width: 200px;
+}
+
+// 去除百度地图logo
+.anchorBL {
+  display: none;
+}

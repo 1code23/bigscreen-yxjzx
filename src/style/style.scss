@@ -1,0 +1,107 @@
+@keyframes fade {
+  0%, 100% { opacity: 1; }
+  25% { opacity: 0.8; }
+  50% { opacity: 0.3; }
+  75% { opacity: 0.8; }
+}
+.fade-blink {
+  animation: fade 0.8s infinite;
+}
+.ripple-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    &.fade-blink {
+      animation: fade 0.8s infinite;
+    }
+    .green,.orange,.red {
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      // width: 80px;
+      // height: 80px;
+      width:100px;
+      height:100px;
+      font-family: YouSheBiaoTiHei;
+      font-size: 40px;
+      font-weight: bold;
+      color: white;
+      text-shadow: 0 2px 4px rgb(54 31 0 / 69%);
+      border-radius: 50%;
+    }
+    .green {
+      background: rgb(161 200 129 / 90%);
+    }
+    .orange {
+      background: rgb(232 151 94 / 90%);
+    }
+    .red {
+      background:rgb(211 113 108 / 90%);
+    }
+    .circle {
+        z-index: 1;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        // width: 80px;
+        // height: 80px;
+        width:100px;
+        height:100px;
+        font-family: YouSheBiaoTiHei, YouSheBiaoTiHei;
+        font-size: 40px;
+        font-weight: bold;
+        color: white;
+        text-shadow: 0 2px 4px rgb(54 31 0 / 69%);
+
+        // background-color: rgba(255, 121, 14, 1);
+        background-color:rgb(242 214 115 / 70%);
+        border-radius: 50%;
+
+      }
+      .ripple {
+        position: absolute;
+        width: 0;
+        height: 0;
+
+        // background-color: rgba(255, 121, 14, 0.3);
+        background-color:rgb(242 214 115 / 30%);
+        border-radius: 50%;
+        animation: ripple 1.5s linear infinite;
+      }
+      .ripple:nth-child(2) {
+        // background-color: rgba(255, 121, 14, 0.7);
+        background-color:rgb(242 214 115 / 70%);
+        animation-delay: 0.5s;
+      }
+      .ripple:nth-child(3) {
+        // background-color: rgba(255, 121, 14, 1);
+        background-color:rgb(242 214 115 / 100%);
+        animation-delay: 1s;
+      }
+  }
+
+
+
+  @keyframes ripple {
+    0% {
+      width: 0;
+      height: 0;
+      opacity: 1;
+    }
+    100% {
+      width: 200px;
+      height: 200px;
+      opacity: 0;
+    }
+  }
+
+  // 全局下拉组件样式统一
+.el-select-dropdown {
+  background: #044b72 !important;
+}

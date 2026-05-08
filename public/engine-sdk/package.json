@@ -1,0 +1,9 @@
+{
+  "name": "BimEngine",
+  "version": "1.0.0",
+  "main": "umd/BimEngine.js",
+  "module": "esm/BimEngine.js",
+  "type": "module",
+  "license": "UNLICENSED",
+  "types": "BimEngine.d.ts"
+}

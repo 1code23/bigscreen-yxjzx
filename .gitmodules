@@ -1,0 +1,3 @@
+[submodule "submodules/bigscreen-common"]
+	path = submodules/bigscreen-common
+	url = http://jira.suitbim.com:37990/scm/bigscreen/bigscreen-common.git
